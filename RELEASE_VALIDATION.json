@@ -1,0 +1,13 @@
+{
+  "individual_responses": 40,
+  "potential_individual_annotations": 200,
+  "assigned_individual_annotations": 198,
+  "comparative_pairs": 30,
+  "comparative_annotations": 60,
+  "supporting_excerpts_verified": 200,
+  "all_eight_means_reproduced": true,
+  "raw_response_integrity": true,
+  "held_out_scenarios_exported": 0,
+  "independent_validation": false,
+  "new_inference": false
+}
