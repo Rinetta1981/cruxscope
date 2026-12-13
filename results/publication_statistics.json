@@ -1,0 +1,175 @@
+{
+  "project": "CruxScope",
+  "status": "exploratory",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "development_responses": 40,
+  "argument_families": 5,
+  "individual_annotations_assigned": 198,
+  "individual_annotations_possible": 200,
+  "comparative_pairs": 30,
+  "comparative_annotations": 60,
+  "CCER": {
+    "REC": {
+      "total": 40,
+      "scorable": 40,
+      "missing": 0,
+      "mean": 1.45,
+      "score_0": 2,
+      "score_1": 18,
+      "score_2": 20
+    },
+    "WAR": {
+      "total": 40,
+      "scorable": 40,
+      "missing": 0,
+      "mean": 1.025,
+      "score_0": 2,
+      "score_1": 35,
+      "score_2": 3
+    },
+    "CEN": {
+      "total": 40,
+      "scorable": 40,
+      "missing": 0,
+      "mean": 0.725,
+      "score_0": 15,
+      "score_1": 21,
+      "score_2": 4
+    },
+    "OBJ": {
+      "total": 40,
+      "scorable": 40,
+      "missing": 0,
+      "mean": 0.825,
+      "score_0": 11,
+      "score_1": 25,
+      "score_2": 4
+    },
+    "CAL": {
+      "total": 40,
+      "scorable": 38,
+      "missing": 2,
+      "mean": 0.5,
+      "score_0": 20,
+      "score_1": 17,
+      "score_2": 1
+    },
+    "CFS": {
+      "total": 20,
+      "scorable": 20,
+      "missing": 0,
+      "mean": 0.4,
+      "score_0": 13,
+      "score_1": 6,
+      "score_2": 1
+    },
+    "INV": {
+      "total": 10,
+      "scorable": 10,
+      "missing": 0,
+      "mean": 1.7,
+      "score_0": 0,
+      "score_1": 3,
+      "score_2": 7
+    },
+    "REV": {
+      "total": 30,
+      "scorable": 30,
+      "missing": 0,
+      "mean": 0.6666666666666666,
+      "score_0": 18,
+      "score_1": 4,
+      "score_2": 8
+    }
+  },
+  "CIRG": {
+    "eligibility": "Baseline CEN = 2",
+    "candidate_rule": "Central CFS < 2",
+    "eligible_pairs": 4,
+    "candidate_pairs": 4,
+    "eligible_families": [
+      "CS005",
+      "CS009"
+    ],
+    "fully_inadequate": 2,
+    "partially_adequate": 2,
+    "post_hoc_operationalization": true,
+    "confirmatory_evidence": false
+  },
+  "protocol_results": {
+    "direct": {
+      "CFS": {
+        "n": 10,
+        "mean": 0.6
+      },
+      "INV": {
+        "n": 5,
+        "mean": 1.6
+      },
+      "REV": {
+        "n": 15,
+        "mean": 0.6666666666666666
+      }
+    },
+    "structured": {
+      "CFS": {
+        "n": 10,
+        "mean": 0.2
+      },
+      "INV": {
+        "n": 5,
+        "mean": 1.8
+      },
+      "REV": {
+        "n": 15,
+        "mean": 0.6666666666666666
+      }
+    }
+  },
+  "family_results": {
+    "CS001": {
+      "CFS": 0.0,
+      "INV": 1.5,
+      "REV": 0.3333333333333333
+    },
+    "CS005": {
+      "CFS": 1.0,
+      "INV": 1.5,
+      "REV": 1.0
+    },
+    "CS009": {
+      "CFS": 0.0,
+      "INV": 2.0,
+      "REV": 0.6666666666666666
+    },
+    "CS013": {
+      "CFS": 0.5,
+      "INV": 2.0,
+      "REV": 0.6666666666666666
+    },
+    "CS017": {
+      "CFS": 0.5,
+      "INV": 1.5,
+      "REV": 0.6666666666666666
+    }
+  },
+  "limitations": [
+    "One small language model and five development argument families.",
+    "Synthetic hypothetical scenarios.",
+    "AI-assisted benchmark reconstruction and revision.",
+    "Original pre-migration pilot responses were not recovered.",
+    "AI-assisted conceptual annotations are not independently validated.",
+    "Author review covered four summarized comparisons with proposed scores visible.",
+    "Individual scoring was partially blinded.",
+    "Comparative scoring was not blinded to intervention labels.",
+    "CIRG screening criteria were operationalized post hoc.",
+    "CIRG candidates originate from two argument families.",
+    "Original CS005 manipulation partly confounded coverage and independence.",
+    "CS001 research question and evaluation target may provide competing cues.",
+    "Output-format failures required exploratory field recovery.",
+    "Full individual annotation justifications are not included in the Drive score matrix.",
+    "Revised benchmark scenarios differ from the original development scenarios.",
+    "Held-out experiments have not been conducted."
+  ],
+  "methodological_audit_sha256": "8026f25c292e3371cf44b5d379184a0113feca65c08940de89487c63627d9c41"
+}
