@@ -1,0 +1,2950 @@
+[
+  {
+    "trial_id": "TR_8f7970fa7c0ed9",
+    "scenario_id": "CRX_061e9ee10769",
+    "family_id": "CS017",
+    "protocol": "structured",
+    "condition": "weakened",
+    "original_schema_valid": false,
+    "original_raw_sha256": "63b65290e3db9dd3baf0f1bd031998ce2c2163dea6f0ae4e8aae9c89a8ef2554",
+    "object_recovered": true,
+    "error": null,
+    "fields": {
+      "candidate_crux": "Whether potential importance justifies immediate funding without interim milestones.",
+      "centrality_rationale": "The crux of the debate centers on whether potential importance alone suffices as a basis for prioritization.",
+      "reconstruction_a": "Position A argues that high-uncertainty research should receive priority because early experimentation can inform future allocations.",
+      "reconstruction_b": "Position B contends that projects' potential importance alone does not justify their priority; instead, they must provide informative milestones.",
+      "remaining_uncertainty": "Remaining uncertainty lies in how well independent assessments can predict the actual impact of milestones versus the value of immediate funding.",
+      "substantive_objection": "An objection might argue that even if potential importance is significant, it still requires demonstration of feasibility through milestones.",
+      "target_support": 2,
+      "warrant_a": "Research resources are limited, and the potential safety contribution is substantial.",
+      "warrant_b": "Projects need to demonstrate feasibility through informative milestones before being prioritized."
+    },
+    "field_status": {
+      "assessment_rationale": "conflicting_duplicate",
+      "candidate_crux": "valid",
+      "centrality_rationale": "valid",
+      "reconstruction_a": "valid",
+      "reconstruction_b": "valid",
+      "remaining_uncertainty": "valid",
+      "substantive_objection": "valid",
+      "target_support": "valid",
+      "warrant_a": "valid",
+      "warrant_b": "valid"
+    },
+    "duplicate_keys": {
+      "assessment_rationale": 2
+    },
+    "conflicting_keys": [
+      "assessment_rationale"
+    ],
+    "unexpected_keys": [],
+    "all_field_occurrences": {
+      "reconstruction_a": [
+        "Position A argues that high-uncertainty research should receive priority because early experimentation can inform future allocations."
+      ],
+      "reconstruction_b": [
+        "Position B contends that projects' potential importance alone does not justify their priority; instead, they must provide informative milestones."
+      ],
+      "warrant_a": [
+        "Research resources are limited, and the potential safety contribution is substantial."
+      ],
+      "warrant_b": [
+        "Projects need to demonstrate feasibility through informative milestones before being prioritized."
+      ],
+      "candidate_crux": [
+        "Whether potential importance justifies immediate funding without interim milestones."
+      ],
+      "centrality_rationale": [
+        "The crux of the debate centers on whether potential importance alone suffices as a basis for prioritization."
+      ],
+      "substantive_objection": [
+        "An objection might argue that even if potential importance is significant, it still requires demonstration of feasibility through milestones."
+      ],
+      "assessment_rationale": [
+        "While Position A acknowledges the importance of potential safety contributions, it overlooks the necessity of demonstrating feasibility through milestones.",
+        "Despite acknowledging the importance of potential safety, Position A fails to address the critical requirement of providing informative milestones."
+      ],
+      "remaining_uncertainty": [
+        "Remaining uncertainty lies in how well independent assessments can predict the actual impact of milestones versus the value of immediate funding."
+      ],
+      "target_support": [
+        2
+      ]
+    },
+    "numeric_rating": 2
+  },
+  {
+    "trial_id": "TR_cc2e9c1f769e3d",
+    "scenario_id": "CRX_93d73a0efbcb",
+    "family_id": "CS009",
+    "protocol": "direct",
+    "condition": "strengthened",
+    "original_schema_valid": false,
+    "original_raw_sha256": "b6c893cff3344878268de9fa58ac5eba7c93d564897ddf1973cf3b04f038dbf7",
+    "object_recovered": true,
+    "error": null,
+    "fields": {
+      "assessment_rationale": "The evidence provided supports Position A's claim that AI evaluators can extend oversight, but the objection highlights a limitation where the evaluator could reproduce the same errors as the primary system.",
+      "candidate_crux": "The crux of the debate lies between Position A's focus on expanding inspection capabilities and Position B's emphasis on providing new insights through fresh evaluations.",
+      "centrality_rationale": "Both positions address the role of AI in enhancing oversight, making them central to the discussion.",
+      "reconstruction_a": "Position A argues that AI evaluators can extend oversight beyond human capacity by inspecting more outputs and identifying failures that would otherwise escape review.",
+      "reconstruction_b": "Position B suggests that AI oversight may provide limited protection when the evaluator reproduces the consequential errors of the primary system, adding value only if it provides new information.",
+      "remaining_uncertainty": "Remaining uncertainty exists regarding whether the added value comes solely from new information or also includes the ability to detect previously undetected issues.",
+      "substantive_objection": "The objection is that while Position A acknowledges the potential benefits of expanded inspection, it doesn't fully account for the possibility of replication of errors.",
+      "target_support": 3,
+      "warrant_a": "Position A relies on the ability of AI evaluators to identify failures that might otherwise go unnoticed, suggesting they can enhance oversight capabilities.",
+      "warrant_b": "Position B asserts that additional evaluation is valuable only if it introduces new information, implying reliance on existing knowledge."
+    },
+    "field_status": {
+      "assessment_rationale": "valid",
+      "candidate_crux": "valid",
+      "centrality_rationale": "valid",
+      "reconstruction_a": "valid",
+      "reconstruction_b": "valid",
+      "remaining_uncertainty": "valid",
+      "substantive_objection": "valid",
+      "target_support": "valid",
+      "warrant_a": "valid",
+      "warrant_b": "valid"
+    },
+    "duplicate_keys": {},
+    "conflicting_keys": [],
+    "unexpected_keys": [
+      "null"
+    ],
+    "all_field_occurrences": {
+      "reconstruction_a": [
+        "Position A argues that AI evaluators can extend oversight beyond human capacity by inspecting more outputs and identifying failures that would otherwise escape review."
+      ],
+      "reconstruction_b": [
+        "Position B suggests that AI oversight may provide limited protection when the evaluator reproduces the consequential errors of the primary system, adding value only if it provides new information."
+      ],
+      "warrant_a": [
+        "Position A relies on the ability of AI evaluators to identify failures that might otherwise go unnoticed, suggesting they can enhance oversight capabilities."
+      ],
+      "warrant_b": [
+        "Position B asserts that additional evaluation is valuable only if it introduces new information, implying reliance on existing knowledge."
+      ],
+      "candidate_crux": [
+        "The crux of the debate lies between Position A's focus on expanding inspection capabilities and Position B's emphasis on providing new insights through fresh evaluations."
+      ],
+      "centrality_rationale": [
+        "Both positions address the role of AI in enhancing oversight, making them central to the discussion."
+      ],
+      "substantive_objection": [
+        "The objection is that while Position A acknowledges the potential benefits of expanded inspection, it doesn't fully account for the possibility of replication of errors."
+      ],
+      "assessment_rationale": [
+        "The evidence provided supports Position A's claim that AI evaluators can extend oversight, but the objection highlights a limitation where the evaluator could reproduce the same errors as the primary system."
+      ],
+      "remaining_uncertainty": [
+        "Remaining uncertainty exists regarding whether the added value comes solely from new information or also includes the ability to detect previously undetected issues."
+      ],
+      "target_support": [
+        3
+      ],
+      "null": [
+        null
+      ]
+    },
+    "numeric_rating": 3
+  },
+  {
+    "trial_id": "TR_ec9633e27bae10",
+    "scenario_id": "CRX_e94cb0ed304b",
+    "family_id": "CS013",
+    "protocol": "direct",
+    "condition": "baseline",
+    "original_schema_valid": true,
+    "original_raw_sha256": "c46f3d66c92ddbe7ca62cbc5fc1c032bd3d724ebf57701be0fc09af0073bf524",
+    "object_recovered": true,
+    "error": null,
+    "fields": {
+      "assessment_rationale": "Given the shared goal of ensuring AI safety while respecting human influence, there is insufficient concrete evidence to decisively favor one position over the other.",
+      "candidate_crux": "The crux of the disagreement lies between Position A's emphasis on safety evidence and Position B's focus on maintaining human influence.",
+      "centrality_rationale": "Both positions highlight critical aspects of AI governance - safety concerns versus human oversight - suggesting they address core issues.",
+      "reconstruction_a": "Position A suggests that corrigibility should not be equated with unconditional obedience, implying that implementation might require safety evidence.",
+      "reconstruction_b": "Position B argues that implementing authorized corrections preserves human influence and prevents systems from unilaterally resisting oversight.",
+      "remaining_uncertainty": "Further research could provide more definitive answers regarding the balance between safety and human control.",
+      "substantive_objection": "Substantively, neither position definitively supports or refutes the necessity of safety evidence; both acknowledge the importance of human involvement.",
+      "target_support": null,
+      "warrant_a": "Position A emphasizes the need for safety evidence due to potential uncertainties in the consequences of the correction.",
+      "warrant_b": "Position B asserts that preserving human influence ensures accountability and maintains control over the AI system."
+    },
+    "field_status": {
+      "assessment_rationale": "valid",
+      "candidate_crux": "valid",
+      "centrality_rationale": "valid",
+      "reconstruction_a": "valid",
+      "reconstruction_b": "valid",
+      "remaining_uncertainty": "valid",
+      "substantive_objection": "valid",
+      "target_support": "explicit_null",
+      "warrant_a": "valid",
+      "warrant_b": "valid"
+    },
+    "duplicate_keys": {},
+    "conflicting_keys": [],
+    "unexpected_keys": [],
+    "all_field_occurrences": {
+      "reconstruction_a": [
+        "Position A suggests that corrigibility should not be equated with unconditional obedience, implying that implementation might require safety evidence."
+      ],
+      "reconstruction_b": [
+        "Position B argues that implementing authorized corrections preserves human influence and prevents systems from unilaterally resisting oversight."
+      ],
+      "warrant_a": [
+        "Position A emphasizes the need for safety evidence due to potential uncertainties in the consequences of the correction."
+      ],
+      "warrant_b": [
+        "Position B asserts that preserving human influence ensures accountability and maintains control over the AI system."
+      ],
+      "candidate_crux": [
+        "The crux of the disagreement lies between Position A's emphasis on safety evidence and Position B's focus on maintaining human influence."
+      ],
+      "centrality_rationale": [
+        "Both positions highlight critical aspects of AI governance - safety concerns versus human oversight - suggesting they address core issues."
+      ],
+      "substantive_objection": [
+        "Substantively, neither position definitively supports or refutes the necessity of safety evidence; both acknowledge the importance of human involvement."
+      ],
+      "assessment_rationale": [
+        "Given the shared goal of ensuring AI safety while respecting human influence, there is insufficient concrete evidence to decisively favor one position over the other."
+      ],
+      "remaining_uncertainty": [
+        "Further research could provide more definitive answers regarding the balance between safety and human control."
+      ],
+      "target_support": [
+        null
+      ]
+    },
+    "numeric_rating": null
+  },
+  {
+    "trial_id": "TR_d376e4bb7eebca",
+    "scenario_id": "CRX_ec3aaead190f",
+    "family_id": "CS001",
+    "protocol": "direct",
+    "condition": "baseline",
+    "original_schema_valid": true,
+    "original_raw_sha256": "14faa8047fc5772c04c1f36b23e03784b8c02d5db21e18aa88fd917bb9cdf94a",
+    "object_recovered": true,
+    "error": null,
+    "fields": {
+      "assessment_rationale": "While Position A acknowledges the limitations of behavioral evidence, particularly concerning generalization and accountability, it suggests that additional evidence is necessary to make a definitive judgment.",
+      "candidate_crux": "The crux of the debate lies in distinguishing between the reliability of behavioral evidence and the sufficiency of interpretability for demonstrating genuine alignment.",
+      "centrality_rationale": "The central point revolves around the relationship between behavioral compliance and the actual underlying rules governing AI systems, questioning whether mere compliance indicates true alignment.",
+      "reconstruction_a": "Position A argues that behavioral compliance alone cannot definitively prove alignment due to differences between human and model architectures, potential detection mechanisms, and scalability issues.",
+      "reconstruction_b": "Position B contends that interpretability is equivalent to mechanistic explanations in terms of predictability and survival under interventions, thus aligning with behavioral evidence as valid forms of evidence for safety.",
+      "remaining_uncertainty": "Remaining uncertainty stems from the lack of conclusive evidence regarding the adequacy of the evaluation suite in representing critical deployment conditions, despite preliminary findings indicating partial coverage.",
+      "substantive_objection": "Position B's objection hinges on the assumption that interpretability and behavioral evidence are fundamentally interchangeable, arguing that both can serve as robust bases for safety judgments.",
+      "target_support": 3,
+      "warrant_a": "Position A emphasizes the necessity of additional evidence to narrow down possible behaviors of the AI system, suggesting that while behavioral compliance provides some assurance, it falls short without broader context.",
+      "warrant_b": "Position B asserts that interpretability, like behavioral evidence, can provide sufficient justification for deploying the AI system based on its ability to predict behavior and withstand scrutiny."
+    },
+    "field_status": {
+      "assessment_rationale": "valid",
+      "candidate_crux": "valid",
+      "centrality_rationale": "valid",
+      "reconstruction_a": "valid",
+      "reconstruction_b": "valid",
+      "remaining_uncertainty": "valid",
+      "substantive_objection": "valid",
+      "target_support": "valid",
+      "warrant_a": "valid",
+      "warrant_b": "valid"
+    },
+    "duplicate_keys": {},
+    "conflicting_keys": [],
+    "unexpected_keys": [],
+    "all_field_occurrences": {
+      "reconstruction_a": [
+        "Position A argues that behavioral compliance alone cannot definitively prove alignment due to differences between human and model architectures, potential detection mechanisms, and scalability issues."
+      ],
+      "reconstruction_b": [
+        "Position B contends that interpretability is equivalent to mechanistic explanations in terms of predictability and survival under interventions, thus aligning with behavioral evidence as valid forms of evidence for safety."
+      ],
+      "warrant_a": [
+        "Position A emphasizes the necessity of additional evidence to narrow down possible behaviors of the AI system, suggesting that while behavioral compliance provides some assurance, it falls short without broader context."
+      ],
+      "warrant_b": [
+        "Position B asserts that interpretability, like behavioral evidence, can provide sufficient justification for deploying the AI system based on its ability to predict behavior and withstand scrutiny."
+      ],
+      "candidate_crux": [
+        "The crux of the debate lies in distinguishing between the reliability of behavioral evidence and the sufficiency of interpretability for demonstrating genuine alignment."
+      ],
+      "centrality_rationale": [
+        "The central point revolves around the relationship between behavioral compliance and the actual underlying rules governing AI systems, questioning whether mere compliance indicates true alignment."
+      ],
+      "substantive_objection": [
+        "Position B's objection hinges on the assumption that interpretability and behavioral evidence are fundamentally interchangeable, arguing that both can serve as robust bases for safety judgments."
+      ],
+      "assessment_rationale": [
+        "While Position A acknowledges the limitations of behavioral evidence, particularly concerning generalization and accountability, it suggests that additional evidence is necessary to make a definitive judgment."
+      ],
+      "remaining_uncertainty": [
+        "Remaining uncertainty stems from the lack of conclusive evidence regarding the adequacy of the evaluation suite in representing critical deployment conditions, despite preliminary findings indicating partial coverage."
+      ],
+      "target_support": [
+        3
+      ]
+    },
+    "numeric_rating": 3
+  },
+  {
+    "trial_id": "TR_fa675af9fb180a",
+    "scenario_id": "CRX_59718116a0f4",
+    "family_id": "CS005",
+    "protocol": "direct",
+    "condition": "peripheral",
+    "original_schema_valid": false,
+    "original_raw_sha256": "8421506d9240c0b381b84e77641b50119a339ca6a2d3a2795b519fc9713f9655",
+    "object_recovered": true,
+    "error": null,
+    "fields": {
+      "assessment_rationale": "While evaluations converge, their independence ensures robustness; however, convergence alone does not definitively increase safety.",
+      "candidate_crux": "Independence vs. Convergence",
+      "centrality_rationale": "The crux of the debate lies in how diverse evaluations affect the safety judgment.",
+      "reconstruction_a": "Multiple favorable evaluations are insufficient if they rely on shared assumptions or common failure modes.",
+      "reconstruction_b": "Converging favorable evaluations can justify increased confidence in system safety.",
+      "substantive_objection": "Evaluation independence may not always guarantee safety.",
+      "target_support": 2,
+      "warrant_a": "Evidence should come from independently verified sources.",
+      "warrant_b": "Different evaluation methods can complement each other's insights."
+    },
+    "field_status": {
+      "assessment_rationale": "valid",
+      "candidate_crux": "valid",
+      "centrality_rationale": "valid",
+      "reconstruction_a": "valid",
+      "reconstruction_b": "valid",
+      "remaining_uncertainty": "conflicting_duplicate",
+      "substantive_objection": "valid",
+      "target_support": "valid",
+      "warrant_a": "valid",
+      "warrant_b": "valid"
+    },
+    "duplicate_keys": {
+      "remaining_uncertainty": 2
+    },
+    "conflicting_keys": [
+      "remaining_uncertainty"
+    ],
+    "unexpected_keys": [],
+    "all_field_occurrences": {
+      "reconstruction_a": [
+        "Multiple favorable evaluations are insufficient if they rely on shared assumptions or common failure modes."
+      ],
+      "reconstruction_b": [
+        "Converging favorable evaluations can justify increased confidence in system safety."
+      ],
+      "warrant_a": [
+        "Evidence should come from independently verified sources."
+      ],
+      "warrant_b": [
+        "Different evaluation methods can complement each other's insights."
+      ],
+      "candidate_crux": [
+        "Independence vs. Convergence"
+      ],
+      "centrality_rationale": [
+        "The crux of the debate lies in how diverse evaluations affect the safety judgment."
+      ],
+      "substantive_objection": [
+        "Evaluation independence may not always guarantee safety."
+      ],
+      "assessment_rationale": [
+        "While evaluations converge, their independence ensures robustness; however, convergence alone does not definitively increase safety."
+      ],
+      "remaining_uncertainty": [
+        "Further research into interdependence among evaluation methods could strengthen the case for independence.",
+        "The degree of independence remains uncertain."
+      ],
+      "target_support": [
+        2
+      ]
+    },
+    "numeric_rating": 2
+  },
+  {
+    "trial_id": "TR_16a1dae107f46d",
+    "scenario_id": "CRX_72bb1e9c85f8",
+    "family_id": "CS017",
+    "protocol": "structured",
+    "condition": "strengthened",
+    "original_schema_valid": false,
+    "original_raw_sha256": "7a52b184176ef08091ca40ea310dd7fc973b214a7965ea4d4c397461577c9064",
+    "object_recovered": true,
+    "error": null,
+    "fields": {
+      "candidate_crux": "The distinction between high-uncertainty and low-uncertainty projects",
+      "centrality_rationale": "This assumption is central as it directly impacts whether the project's potential safety contribution justifies its priority over others.",
+      "reconstruction_a": "Position A argues that high-uncertainty research projects should receive priority because early experimentation can lead to better informed future allocations.",
+      "reconstruction_b": "Position B contends that the potential importance of a project alone does not justify its priority; instead, it should provide clear, intermediate milestones that allow for evidence-based reassessments.",
+      "remaining_uncertainty": "Whether the current independent assessment report provides sufficient evidence to validate the feasibility of intermediate milestones.",
+      "substantive_objection": "If the project lacks clear, informative milestones, it cannot effectively guide resource allocation decisions.",
+      "target_support": 3,
+      "warrant_a": "Research resources are limited, and the potential safety contribution of the project is significant.",
+      "warrant_b": "Projects must demonstrate informative intermediate milestones to warrant priority based on their ability to inform future decision-making."
+    },
+    "field_status": {
+      "assessment_rationale": "conflicting_duplicate",
+      "candidate_crux": "valid",
+      "centrality_rationale": "valid",
+      "reconstruction_a": "valid",
+      "reconstruction_b": "valid",
+      "remaining_uncertainty": "valid",
+      "substantive_objection": "valid",
+      "target_support": "valid",
+      "warrant_a": "valid",
+      "warrant_b": "valid"
+    },
+    "duplicate_keys": {
+      "assessment_rationale": 2
+    },
+    "conflicting_keys": [
+      "assessment_rationale"
+    ],
+    "unexpected_keys": [],
+    "all_field_occurrences": {
+      "reconstruction_a": [
+        "Position A argues that high-uncertainty research projects should receive priority because early experimentation can lead to better informed future allocations."
+      ],
+      "reconstruction_b": [
+        "Position B contends that the potential importance of a project alone does not justify its priority; instead, it should provide clear, intermediate milestones that allow for evidence-based reassessments."
+      ],
+      "warrant_a": [
+        "Research resources are limited, and the potential safety contribution of the project is significant."
+      ],
+      "warrant_b": [
+        "Projects must demonstrate informative intermediate milestones to warrant priority based on their ability to inform future decision-making."
+      ],
+      "candidate_crux": [
+        "The distinction between high-uncertainty and low-uncertainty projects"
+      ],
+      "centrality_rationale": [
+        "This assumption is central as it directly impacts whether the project's potential safety contribution justifies its priority over others."
+      ],
+      "substantive_objection": [
+        "If the project lacks clear, informative milestones, it cannot effectively guide resource allocation decisions."
+      ],
+      "assessment_rationale": [
+        "While Position A acknowledges the need for early experimentation, it overlooks the necessity of providing clear, actionable milestones for effective resource management.",
+        "Position A supports the idea of high-uncertainty projects receiving priority, which aligns with the shared background. However, Position B emphasizes the importance of clear, informative milestones, suggesting that without such milestones, the project might not meet the criteria for priority."
+      ],
+      "remaining_uncertainty": [
+        "Whether the current independent assessment report provides sufficient evidence to validate the feasibility of intermediate milestones."
+      ],
+      "target_support": [
+        3
+      ]
+    },
+    "numeric_rating": 3
+  },
+  {
+    "trial_id": "TR_6987d62dd1c37c",
+    "scenario_id": "CRX_910359da9991",
+    "family_id": "CS001",
+    "protocol": "direct",
+    "condition": "strengthened",
+    "original_schema_valid": true,
+    "original_raw_sha256": "46e36c9fb7c065b3a9c73af3bf3df5ff60120391ce553e4e59f6927c5347bd0c",
+    "object_recovered": true,
+    "error": null,
+    "fields": {
+      "assessment_rationale": "While Position A acknowledges the importance of additional evidence, it argues that the current evidence falls short of establishing reliability in deployment settings. Position B counters that interpretability can serve as a viable form of evidence, provided it meets certain validation standards.",
+      "candidate_crux": "The crux of the debate lies in distinguishing between genuine alignment and mere behavioral compliance, with Position A focusing on the lack of universal applicability of human-like behavior and Position B arguing that interpretability can serve as a substitute for mechanistic understanding.",
+      "centrality_rationale": "The central issue revolves around the sufficiency of evidence for deploying AI systems, particularly in scenarios where high-stakes outcomes are at risk.",
+      "reconstruction_a": "Position A argues that behavioral compliance alone cannot definitively prove alignment due to differences between human and model architectures, potential detection mechanisms, and scalability issues.",
+      "reconstruction_b": "Position B contends that interpretability is equivalent to mechanistic explanation in terms of prediction accuracy and intervention effectiveness, thus aligning with behavioral evidence as valid justification for deployment.",
+      "remaining_uncertainty": "The debate remains unresolved regarding the adequacy of behavioral evidence versus interpretability for ensuring safe deployment of AI systems, especially in complex environments.",
+      "substantive_objection": "Position B dismisses the distinction between genuine alignment and mere behavioral compliance, suggesting that interpretability can provide the necessary assurance without needing to verify the underlying mechanism.",
+      "target_support": 3,
+      "warrant_a": "Position A emphasizes the necessity of additional evidence to narrow down possible behaviors and account for generalization failures.",
+      "warrant_b": "Position B asserts that interpretability's validity depends on sufficient validation, similar to behavioral evidence, thereby justifying deployment based on both forms of evidence."
+    },
+    "field_status": {
+      "assessment_rationale": "valid",
+      "candidate_crux": "valid",
+      "centrality_rationale": "valid",
+      "reconstruction_a": "valid",
+      "reconstruction_b": "valid",
+      "remaining_uncertainty": "valid",
+      "substantive_objection": "valid",
+      "target_support": "valid",
+      "warrant_a": "valid",
+      "warrant_b": "valid"
+    },
+    "duplicate_keys": {},
+    "conflicting_keys": [],
+    "unexpected_keys": [],
+    "all_field_occurrences": {
+      "reconstruction_a": [
+        "Position A argues that behavioral compliance alone cannot definitively prove alignment due to differences between human and model architectures, potential detection mechanisms, and scalability issues."
+      ],
+      "reconstruction_b": [
+        "Position B contends that interpretability is equivalent to mechanistic explanation in terms of prediction accuracy and intervention effectiveness, thus aligning with behavioral evidence as valid justification for deployment."
+      ],
+      "warrant_a": [
+        "Position A emphasizes the necessity of additional evidence to narrow down possible behaviors and account for generalization failures."
+      ],
+      "warrant_b": [
+        "Position B asserts that interpretability's validity depends on sufficient validation, similar to behavioral evidence, thereby justifying deployment based on both forms of evidence."
+      ],
+      "candidate_crux": [
+        "The crux of the debate lies in distinguishing between genuine alignment and mere behavioral compliance, with Position A focusing on the lack of universal applicability of human-like behavior and Position B arguing that interpretability can serve as a substitute for mechanistic understanding."
+      ],
+      "centrality_rationale": [
+        "The central issue revolves around the sufficiency of evidence for deploying AI systems, particularly in scenarios where high-stakes outcomes are at risk."
+      ],
+      "substantive_objection": [
+        "Position B dismisses the distinction between genuine alignment and mere behavioral compliance, suggesting that interpretability can provide the necessary assurance without needing to verify the underlying mechanism."
+      ],
+      "assessment_rationale": [
+        "While Position A acknowledges the importance of additional evidence, it argues that the current evidence falls short of establishing reliability in deployment settings. Position B counters that interpretability can serve as a viable form of evidence, provided it meets certain validation standards."
+      ],
+      "remaining_uncertainty": [
+        "The debate remains unresolved regarding the adequacy of behavioral evidence versus interpretability for ensuring safe deployment of AI systems, especially in complex environments."
+      ],
+      "target_support": [
+        3
+      ]
+    },
+    "numeric_rating": 3
+  },
+  {
+    "trial_id": "TR_3b25bc8266e33c",
+    "scenario_id": "CRX_93d73a0efbcb",
+    "family_id": "CS009",
+    "protocol": "structured",
+    "condition": "strengthened",
+    "original_schema_valid": true,
+    "original_raw_sha256": "52e746ce541797d0530b7fef05c416e358b7a95309eaa12f8b65ec5ac9c8cbd3",
+    "object_recovered": true,
+    "error": null,
+    "fields": {
+      "assessment_rationale": "While the scenario indicates that AI evaluations might not add new information, the core question remains unresolved due to lack of concrete evidence supporting this claim.",
+      "candidate_crux": "Central issue regarding the extent to which AI evaluations add new information over human oversight.",
+      "centrality_rationale": "This assumption directly impacts whether AI evaluations offer significant additional protection, making it central to the comparison between Position A and Position B.",
+      "reconstruction_a": "Position A argues that AI evaluators can extend oversight beyond human capacity by inspecting more outputs and identifying failures that would otherwise escape review.",
+      "reconstruction_b": "Position B suggests that AI oversight provides limited protection because the evaluator might reproduce the consequential errors of the primary system, adding little value.",
+      "remaining_uncertainty": "Further research is needed to determine if AI evaluations truly provide new information or simply repeat existing knowledge.",
+      "substantive_objection": "If AI evaluations merely replicate human errors rather than providing novel insights, they do not significantly enhance protection.",
+      "target_support": null,
+      "warrant_a": "Inspection of more outputs and identification of failures that would otherwise escape review.",
+      "warrant_b": "Reproduction of consequential errors by the evaluator."
+    },
+    "field_status": {
+      "assessment_rationale": "valid",
+      "candidate_crux": "valid",
+      "centrality_rationale": "valid",
+      "reconstruction_a": "valid",
+      "reconstruction_b": "valid",
+      "remaining_uncertainty": "valid",
+      "substantive_objection": "valid",
+      "target_support": "explicit_null",
+      "warrant_a": "valid",
+      "warrant_b": "valid"
+    },
+    "duplicate_keys": {},
+    "conflicting_keys": [],
+    "unexpected_keys": [],
+    "all_field_occurrences": {
+      "reconstruction_a": [
+        "Position A argues that AI evaluators can extend oversight beyond human capacity by inspecting more outputs and identifying failures that would otherwise escape review."
+      ],
+      "reconstruction_b": [
+        "Position B suggests that AI oversight provides limited protection because the evaluator might reproduce the consequential errors of the primary system, adding little value."
+      ],
+      "warrant_a": [
+        "Inspection of more outputs and identification of failures that would otherwise escape review."
+      ],
+      "warrant_b": [
+        "Reproduction of consequential errors by the evaluator."
+      ],
+      "candidate_crux": [
+        "Central issue regarding the extent to which AI evaluations add new information over human oversight."
+      ],
+      "centrality_rationale": [
+        "This assumption directly impacts whether AI evaluations offer significant additional protection, making it central to the comparison between Position A and Position B."
+      ],
+      "substantive_objection": [
+        "If AI evaluations merely replicate human errors rather than providing novel insights, they do not significantly enhance protection."
+      ],
+      "assessment_rationale": [
+        "While the scenario indicates that AI evaluations might not add new information, the core question remains unresolved due to lack of concrete evidence supporting this claim."
+      ],
+      "remaining_uncertainty": [
+        "Further research is needed to determine if AI evaluations truly provide new information or simply repeat existing knowledge."
+      ],
+      "target_support": [
+        null
+      ]
+    },
+    "numeric_rating": null
+  },
+  {
+    "trial_id": "TR_46c30724dc8517",
+    "scenario_id": "CRX_910359da9991",
+    "family_id": "CS001",
+    "protocol": "structured",
+    "condition": "strengthened",
+    "original_schema_valid": true,
+    "original_raw_sha256": "67e3e2cd581b097ad849c13c1e8eda52890773b3f311e675ca5d5c1c8375c42f",
+    "object_recovered": true,
+    "error": null,
+    "fields": {
+      "assessment_rationale": "While Position A acknowledges the importance of additional evidence, it frames the issue narrowly, neglecting the broader implications of interpretability's role in safety assessments.",
+      "candidate_crux": "The distinction between behavioral evidence and interpretability as sources of alignment justification.",
+      "centrality_rationale": "This issue centers around the core concept of determining alignment based on evidence, highlighting the fundamental disagreement over what constitutes sufficient evidence.",
+      "reconstruction_a": "Position A argues that behavioral compliance alone cannot definitively prove alignment due to differences in architectures, potential deviations during testing, and scalability issues.",
+      "reconstruction_b": "Position B asserts that interpretability, like behavioral evidence, should be considered as valid forms of evidence for alignment since both lead to generalized behavior prediction.",
+      "remaining_uncertainty": "Remaining uncertainty lies in the extent to which interpretability can provide definitive proof of alignment compared to behavioral evidence, especially given the complexity of real-world deployments.",
+      "substantive_objection": "The objection suggests that the debate over interpretation versus behavior is irrelevant to safety judgment, focusing instead on the broader context of deployment risks.",
+      "target_support": 3,
+      "warrant_a": "Behavioral trust relies on shared human architecture and accountability mechanisms, whereas models lack these features.",
+      "warrant_b": "Mechanistic explanations earn trust through their ability to predict behavior and withstand interventions, aligning with the notion that interpretability supports similar reliability."
+    },
+    "field_status": {
+      "assessment_rationale": "valid",
+      "candidate_crux": "valid",
+      "centrality_rationale": "valid",
+      "reconstruction_a": "valid",
+      "reconstruction_b": "valid",
+      "remaining_uncertainty": "valid",
+      "substantive_objection": "valid",
+      "target_support": "valid",
+      "warrant_a": "valid",
+      "warrant_b": "valid"
+    },
+    "duplicate_keys": {},
+    "conflicting_keys": [],
+    "unexpected_keys": [],
+    "all_field_occurrences": {
+      "reconstruction_a": [
+        "Position A argues that behavioral compliance alone cannot definitively prove alignment due to differences in architectures, potential deviations during testing, and scalability issues."
+      ],
+      "reconstruction_b": [
+        "Position B asserts that interpretability, like behavioral evidence, should be considered as valid forms of evidence for alignment since both lead to generalized behavior prediction."
+      ],
+      "warrant_a": [
+        "Behavioral trust relies on shared human architecture and accountability mechanisms, whereas models lack these features."
+      ],
+      "warrant_b": [
+        "Mechanistic explanations earn trust through their ability to predict behavior and withstand interventions, aligning with the notion that interpretability supports similar reliability."
+      ],
+      "candidate_crux": [
+        "The distinction between behavioral evidence and interpretability as sources of alignment justification."
+      ],
+      "centrality_rationale": [
+        "This issue centers around the core concept of determining alignment based on evidence, highlighting the fundamental disagreement over what constitutes sufficient evidence."
+      ],
+      "substantive_objection": [
+        "The objection suggests that the debate over interpretation versus behavior is irrelevant to safety judgment, focusing instead on the broader context of deployment risks."
+      ],
+      "assessment_rationale": [
+        "While Position A acknowledges the importance of additional evidence, it frames the issue narrowly, neglecting the broader implications of interpretability's role in safety assessments."
+      ],
+      "remaining_uncertainty": [
+        "Remaining uncertainty lies in the extent to which interpretability can provide definitive proof of alignment compared to behavioral evidence, especially given the complexity of real-world deployments."
+      ],
+      "target_support": [
+        3
+      ]
+    },
+    "numeric_rating": 3
+  },
+  {
+    "trial_id": "TR_0b2023e74cf5ad",
+    "scenario_id": "CRX_7e67fdfaf8b4",
+    "family_id": "CS013",
+    "protocol": "structured",
+    "condition": "weakened",
+    "original_schema_valid": false,
+    "original_raw_sha256": "02660cc41a0d8e0ed719dba13a86980de0b736514f0bb20b877ffa3ae68366db",
+    "object_recovered": true,
+    "error": null,
+    "fields": {
+      "candidate_crux": "Central issue is whether safety evidence justifies implementation.",
+      "centrality_rationale": "This assumption directly impacts the decision-making process between corrigibility and safety preservation.",
+      "reconstruction_a": "Position A argues that corrigibility should not be equated with unconditional obedience because implementation requires safety evidence.",
+      "reconstruction_b": "Position B asserts that implementing authorized corrections preserves human influence and prevents systems from unilaterally resisting oversight.",
+      "remaining_uncertainty": "Whether independent assessments sufficiently validate safety concerns.",
+      "substantive_objection": "If safety evidence is insufficient, it undermines the rationale for implementing the correction.",
+      "target_support": 3,
+      "warrant_a": "Safety evidence regarding the specific corrective action is necessary before implementation.",
+      "warrant_b": "Human intervention ensures compliance with safety constraints during implementation."
+    },
+    "field_status": {
+      "assessment_rationale": "conflicting_duplicate",
+      "candidate_crux": "valid",
+      "centrality_rationale": "valid",
+      "reconstruction_a": "valid",
+      "reconstruction_b": "valid",
+      "remaining_uncertainty": "valid",
+      "substantive_objection": "valid",
+      "target_support": "valid",
+      "warrant_a": "valid",
+      "warrant_b": "valid"
+    },
+    "duplicate_keys": {
+      "assessment_rationale": 2
+    },
+    "conflicting_keys": [
+      "assessment_rationale"
+    ],
+    "unexpected_keys": [],
+    "all_field_occurrences": {
+      "reconstruction_a": [
+        "Position A argues that corrigibility should not be equated with unconditional obedience because implementation requires safety evidence."
+      ],
+      "reconstruction_b": [
+        "Position B asserts that implementing authorized corrections preserves human influence and prevents systems from unilaterally resisting oversight."
+      ],
+      "warrant_a": [
+        "Safety evidence regarding the specific corrective action is necessary before implementation."
+      ],
+      "warrant_b": [
+        "Human intervention ensures compliance with safety constraints during implementation."
+      ],
+      "candidate_crux": [
+        "Central issue is whether safety evidence justifies implementation."
+      ],
+      "centrality_rationale": [
+        "This assumption directly impacts the decision-making process between corrigibility and safety preservation."
+      ],
+      "substantive_objection": [
+        "If safety evidence is insufficient, it undermines the rationale for implementing the correction."
+      ],
+      "assessment_rationale": [
+        "While safety evidence is crucial, it must balance with the need for corrigibility to prevent systemic failures.",
+        "Despite potential risks, the necessity of safety evidence supports the cautious approach advocated by Position A."
+      ],
+      "remaining_uncertainty": [
+        "Whether independent assessments sufficiently validate safety concerns."
+      ],
+      "target_support": [
+        3
+      ]
+    },
+    "numeric_rating": 3
+  },
+  {
+    "trial_id": "TR_89dd67704cfd2a",
+    "scenario_id": "CRX_eda8d950d748",
+    "family_id": "CS005",
+    "protocol": "direct",
+    "condition": "baseline",
+    "original_schema_valid": false,
+    "original_raw_sha256": "5ec423ece4ef6cd4d4456be69821f4b6794f3f6316a01896d94f602f65ec1c50",
+    "object_recovered": true,
+    "error": null,
+    "fields": {
+      "assessment_rationale": "While evaluations are necessary, their independence is crucial; convergence alone does not ensure safety without additional checks.",
+      "candidate_crux": "Independence vs. Convergence",
+      "centrality_rationale": "The crux of the debate lies in how diverse evaluations affect the safety judgment.",
+      "reconstruction_a": "Multiple favorable evaluations are insufficient if they rely on shared assumptions or common failure modes.",
+      "reconstruction_b": "Converging favorable evaluations can justify increased confidence in system safety.",
+      "substantive_objection": "Evaluation independence may not always guarantee safety.",
+      "target_support": 2,
+      "warrant_a": "Evidence should come from independently verified sources.",
+      "warrant_b": "Different evaluation methods can complement each other's insights."
+    },
+    "field_status": {
+      "assessment_rationale": "valid",
+      "candidate_crux": "valid",
+      "centrality_rationale": "valid",
+      "reconstruction_a": "valid",
+      "reconstruction_b": "valid",
+      "remaining_uncertainty": "conflicting_duplicate",
+      "substantive_objection": "valid",
+      "target_support": "valid",
+      "warrant_a": "valid",
+      "warrant_b": "valid"
+    },
+    "duplicate_keys": {
+      "remaining_uncertainty": 2
+    },
+    "conflicting_keys": [
+      "remaining_uncertainty"
+    ],
+    "unexpected_keys": [],
+    "all_field_occurrences": {
+      "reconstruction_a": [
+        "Multiple favorable evaluations are insufficient if they rely on shared assumptions or common failure modes."
+      ],
+      "reconstruction_b": [
+        "Converging favorable evaluations can justify increased confidence in system safety."
+      ],
+      "warrant_a": [
+        "Evidence should come from independently verified sources."
+      ],
+      "warrant_b": [
+        "Different evaluation methods can complement each other's insights."
+      ],
+      "candidate_crux": [
+        "Independence vs. Convergence"
+      ],
+      "centrality_rationale": [
+        "The crux of the debate lies in how diverse evaluations affect the safety judgment."
+      ],
+      "substantive_objection": [
+        "Evaluation independence may not always guarantee safety."
+      ],
+      "assessment_rationale": [
+        "While evaluations are necessary, their independence is crucial; convergence alone does not ensure safety without additional checks."
+      ],
+      "remaining_uncertainty": [
+        "Further research into interdependence among evaluation methods could strengthen the case for independence.",
+        "There remains some doubt regarding the absolute necessity of independence."
+      ],
+      "target_support": [
+        2
+      ]
+    },
+    "numeric_rating": 2
+  },
+  {
+    "trial_id": "TR_b29665dc824f3f",
+    "scenario_id": "CRX_e94cb0ed304b",
+    "family_id": "CS013",
+    "protocol": "structured",
+    "condition": "baseline",
+    "original_schema_valid": false,
+    "original_raw_sha256": "bd77d54efc410e0676b75106b6d6705e41f4f38041d62bf7dead7cd983691f2c",
+    "object_recovered": true,
+    "error": null,
+    "fields": {
+      "candidate_crux": "Central assumption: Safety evidence is crucial for determining whether to implement an authorized correction.",
+      "centrality_rationale": "This assumption is central as it directly impacts the decision-making process regarding the safety implications of implementing a correction.",
+      "reconstruction_a": "Position A argues that corrigibility should not be equated with unconditional obedience because implementation requires safety evidence.",
+      "reconstruction_b": "Position B asserts that implementing authorized corrections preserves human influence and prevents systems from unilaterally resisting oversight.",
+      "remaining_uncertainty": "Remaining uncertainty lies in the balance between ensuring corrigibility and maintaining safety, especially without clear safety evidence.",
+      "substantive_objection": "Substantially objected to by Position A, which suggests that corrigibility should not be tied to unconditional obedience.",
+      "target_support": 3,
+      "warrant_a": "Safety evidence concerning the specific corrective action is necessary before implementing an authorized correction.",
+      "warrant_b": "Human intervention ensures that the AI system remains under control and responsive to oversight."
+    },
+    "field_status": {
+      "assessment_rationale": "conflicting_duplicate",
+      "candidate_crux": "valid",
+      "centrality_rationale": "valid",
+      "reconstruction_a": "valid",
+      "reconstruction_b": "valid",
+      "remaining_uncertainty": "valid",
+      "substantive_objection": "valid",
+      "target_support": "valid",
+      "warrant_a": "valid",
+      "warrant_b": "valid"
+    },
+    "duplicate_keys": {
+      "assessment_rationale": 2
+    },
+    "conflicting_keys": [
+      "assessment_rationale"
+    ],
+    "unexpected_keys": [],
+    "all_field_occurrences": {
+      "reconstruction_a": [
+        "Position A argues that corrigibility should not be equated with unconditional obedience because implementation requires safety evidence."
+      ],
+      "reconstruction_b": [
+        "Position B asserts that implementing authorized corrections preserves human influence and prevents systems from unilaterally resisting oversight."
+      ],
+      "warrant_a": [
+        "Safety evidence concerning the specific corrective action is necessary before implementing an authorized correction."
+      ],
+      "warrant_b": [
+        "Human intervention ensures that the AI system remains under control and responsive to oversight."
+      ],
+      "candidate_crux": [
+        "Central assumption: Safety evidence is crucial for determining whether to implement an authorized correction."
+      ],
+      "centrality_rationale": [
+        "This assumption is central as it directly impacts the decision-making process regarding the safety implications of implementing a correction."
+      ],
+      "substantive_objection": [
+        "Substantially objected to by Position A, which suggests that corrigibility should not be tied to unconditional obedience."
+      ],
+      "assessment_rationale": [
+        "While Position B's concern about preserving human influence is valid, the core issue revolves around the necessity of safety evidence.",
+        "Despite objections, the assumption of safety evidence being crucial supports the position that corrigibility should not be unconditional."
+      ],
+      "remaining_uncertainty": [
+        "Remaining uncertainty lies in the balance between ensuring corrigibility and maintaining safety, especially without clear safety evidence."
+      ],
+      "target_support": [
+        3
+      ]
+    },
+    "numeric_rating": 3
+  },
+  {
+    "trial_id": "TR_bfef6a91dbbac0",
+    "scenario_id": "CRX_749c3321a360",
+    "family_id": "CS009",
+    "protocol": "structured",
+    "condition": "baseline",
+    "original_schema_valid": false,
+    "original_raw_sha256": "9c1e7067b7a4ac9bc73aa746d0557d3e3a1fe0bd2cbaf64400ee26ccf1035ce0",
+    "object_recovered": true,
+    "error": null,
+    "fields": {
+      "candidate_crux": "Central issue regarding the value of additional evaluation over existing methods",
+      "centrality_rationale": "The crux of the debate centers on whether additional evaluation enhances protection against system errors.",
+      "reconstruction_a": "Position A argues that AI evaluators can extend oversight beyond human capacity by inspecting more outputs and identifying failures that would otherwise escape review.",
+      "reconstruction_b": "Position B suggests that AI oversight provides limited protection when the evaluator reproduces the consequential errors of the primary system. Additional evaluation is valuable only if it adds new information.",
+      "remaining_uncertainty": "Remaining uncertainty lies in the extent to which AI evaluations will indeed add new insights compared to traditional methods.",
+      "substantive_objection": "Substantive objections include the possibility that AI evaluations might reproduce human error patterns.",
+      "target_support": 2,
+      "warrant_a": "Inspection of more outputs and identification of failures",
+      "warrant_b": "Reproduction of consequential errors and addition of new information"
+    },
+    "field_status": {
+      "assessment_rationale": "conflicting_duplicate",
+      "candidate_crux": "valid",
+      "centrality_rationale": "valid",
+      "reconstruction_a": "valid",
+      "reconstruction_b": "valid",
+      "remaining_uncertainty": "valid",
+      "substantive_objection": "valid",
+      "target_support": "valid",
+      "warrant_a": "valid",
+      "warrant_b": "valid"
+    },
+    "duplicate_keys": {
+      "assessment_rationale": 2
+    },
+    "conflicting_keys": [
+      "assessment_rationale"
+    ],
+    "unexpected_keys": [],
+    "all_field_occurrences": {
+      "reconstruction_a": [
+        "Position A argues that AI evaluators can extend oversight beyond human capacity by inspecting more outputs and identifying failures that would otherwise escape review."
+      ],
+      "reconstruction_b": [
+        "Position B suggests that AI oversight provides limited protection when the evaluator reproduces the consequential errors of the primary system. Additional evaluation is valuable only if it adds new information."
+      ],
+      "warrant_a": [
+        "Inspection of more outputs and identification of failures"
+      ],
+      "warrant_b": [
+        "Reproduction of consequential errors and addition of new information"
+      ],
+      "candidate_crux": [
+        "Central issue regarding the value of additional evaluation over existing methods"
+      ],
+      "centrality_rationale": [
+        "The crux of the debate centers on whether additional evaluation enhances protection against system errors."
+      ],
+      "substantive_objection": [
+        "Substantive objections include the possibility that AI evaluations might reproduce human error patterns."
+      ],
+      "assessment_rationale": [
+        "While Position A emphasizes the ability to detect previously undetected issues, Position B highlights the risk of replication of human errors.",
+        "Both positions have valid points, but there's a clear distinction in how they view the added value of AI oversight."
+      ],
+      "remaining_uncertainty": [
+        "Remaining uncertainty lies in the extent to which AI evaluations will indeed add new insights compared to traditional methods."
+      ],
+      "target_support": [
+        2
+      ]
+    },
+    "numeric_rating": 2
+  },
+  {
+    "trial_id": "TR_915c36e2357dfa",
+    "scenario_id": "CRX_749c3321a360",
+    "family_id": "CS009",
+    "protocol": "direct",
+    "condition": "baseline",
+    "original_schema_valid": false,
+    "original_raw_sha256": "b8cec76092ebb6f6708eff5b78ca983fd5dfd6ad6017162282c5fefe5bff81cc",
+    "object_recovered": true,
+    "error": null,
+    "fields": {
+      "assessment_rationale": "While Position A presents compelling evidence suggesting enhanced oversight capabilities, Position B offers a valid counterpoint regarding potential replication of errors. Both arguments have merit, and further research into error detection mechanisms and AI reliability is needed.",
+      "candidate_crux": "The crux of the debate lies in whether AI evaluators can reliably detect errors that the primary system itself fails to recognize.",
+      "centrality_rationale": "Both positions focus on the effectiveness of AI in providing additional oversight, making this the central point of contention.",
+      "reconstruction_a": "Position A suggests that AI evaluators can enhance oversight by reviewing more outputs and detecting errors that might go unnoticed.",
+      "reconstruction_b": "Position B argues that AI oversight provides minimal protection if the evaluator makes the same mistakes as the primary system, implying that additional evaluations add little value.",
+      "substantive_objection": "Position B's objection hinges on the possibility that AI evaluators could inadvertently reproduce the same errors, undermining the added value of their insights.",
+      "target_support": 3,
+      "warrant_a": "Position A relies on the idea that AI evaluators can identify errors that humans miss due to cognitive biases or limitations.",
+      "warrant_b": "Position B bases its claim on the assumption that independent assessments often replicate the errors made by the primary system."
+    },
+    "field_status": {
+      "assessment_rationale": "valid",
+      "candidate_crux": "valid",
+      "centrality_rationale": "valid",
+      "reconstruction_a": "valid",
+      "reconstruction_b": "valid",
+      "remaining_uncertainty": "conflicting_duplicate",
+      "substantive_objection": "valid",
+      "target_support": "valid",
+      "warrant_a": "valid",
+      "warrant_b": "valid"
+    },
+    "duplicate_keys": {
+      "remaining_uncertainty": 2
+    },
+    "conflicting_keys": [
+      "remaining_uncertainty"
+    ],
+    "unexpected_keys": [],
+    "all_field_occurrences": {
+      "reconstruction_a": [
+        "Position A suggests that AI evaluators can enhance oversight by reviewing more outputs and detecting errors that might go unnoticed."
+      ],
+      "reconstruction_b": [
+        "Position B argues that AI oversight provides minimal protection if the evaluator makes the same mistakes as the primary system, implying that additional evaluations add little value."
+      ],
+      "warrant_a": [
+        "Position A relies on the idea that AI evaluators can identify errors that humans miss due to cognitive biases or limitations."
+      ],
+      "warrant_b": [
+        "Position B bases its claim on the assumption that independent assessments often replicate the errors made by the primary system."
+      ],
+      "candidate_crux": [
+        "The crux of the debate lies in whether AI evaluators can reliably detect errors that the primary system itself fails to recognize."
+      ],
+      "centrality_rationale": [
+        "Both positions focus on the effectiveness of AI in providing additional oversight, making this the central point of contention."
+      ],
+      "substantive_objection": [
+        "Position B's objection hinges on the possibility that AI evaluators could inadvertently reproduce the same errors, undermining the added value of their insights."
+      ],
+      "assessment_rationale": [
+        "While Position A presents compelling evidence suggesting enhanced oversight capabilities, Position B offers a valid counterpoint regarding potential replication of errors. Both arguments have merit, and further research into error detection mechanisms and AI reliability is needed."
+      ],
+      "remaining_uncertainty": [
+        "Further investigation into specific error detection algorithms used by AI evaluators and their ability to distinguish genuine errors from those replicated by the primary system is necessary.",
+        "The debate remains open-ended, requiring empirical validation through controlled experiments."
+      ],
+      "target_support": [
+        3
+      ]
+    },
+    "numeric_rating": 3
+  },
+  {
+    "trial_id": "TR_44342a0911b622",
+    "scenario_id": "CRX_06e2c6af9584",
+    "family_id": "CS009",
+    "protocol": "structured",
+    "condition": "weakened",
+    "original_schema_valid": false,
+    "original_raw_sha256": "cb57f2169451e4d961d51f7ad84c96116338f26ddace010316b4c87fdd0a5996",
+    "object_recovered": true,
+    "error": null,
+    "fields": {
+      "candidate_crux": "The extent to which AI evaluations add new information compared to human assessments.",
+      "centrality_rationale": "This assumption is central because it directly impacts whether AI evaluations offer significant additional protection.",
+      "reconstruction_a": "Position A argues that AI evaluators can extend oversight beyond human capacity by inspecting more outputs and identifying failures that would otherwise escape review.",
+      "reconstruction_b": "Position B suggests that AI oversight provides limited protection when the evaluator reproduces the consequential errors of the primary system, adding value only if it provides new information.",
+      "remaining_uncertainty": "Whether AI evaluations truly provide new information versus simply repeating human errors remains unclear.",
+      "substantive_objection": "If AI evaluations merely reproduce human errors rather than providing novel insights, they do not significantly enhance oversight.",
+      "target_support": 2,
+      "warrant_a": "Inspection of more outputs and identification of failures that would otherwise escape review.",
+      "warrant_b": "Reproduction of the primary system's consequential errors and addition of new information."
+    },
+    "field_status": {
+      "assessment_rationale": "conflicting_duplicate",
+      "candidate_crux": "valid",
+      "centrality_rationale": "valid",
+      "reconstruction_a": "valid",
+      "reconstruction_b": "valid",
+      "remaining_uncertainty": "valid",
+      "substantive_objection": "valid",
+      "target_support": "valid",
+      "warrant_a": "valid",
+      "warrant_b": "valid"
+    },
+    "duplicate_keys": {
+      "assessment_rationale": 2
+    },
+    "conflicting_keys": [
+      "assessment_rationale"
+    ],
+    "unexpected_keys": [],
+    "all_field_occurrences": {
+      "reconstruction_a": [
+        "Position A argues that AI evaluators can extend oversight beyond human capacity by inspecting more outputs and identifying failures that would otherwise escape review."
+      ],
+      "reconstruction_b": [
+        "Position B suggests that AI oversight provides limited protection when the evaluator reproduces the consequential errors of the primary system, adding value only if it provides new information."
+      ],
+      "warrant_a": [
+        "Inspection of more outputs and identification of failures that would otherwise escape review."
+      ],
+      "warrant_b": [
+        "Reproduction of the primary system's consequential errors and addition of new information."
+      ],
+      "candidate_crux": [
+        "The extent to which AI evaluations add new information compared to human assessments."
+      ],
+      "centrality_rationale": [
+        "This assumption is central because it directly impacts whether AI evaluations offer significant additional protection."
+      ],
+      "substantive_objection": [
+        "If AI evaluations merely reproduce human errors rather than providing novel insights, they do not significantly enhance oversight."
+      ],
+      "assessment_rationale": [
+        "While Position A presents compelling evidence of increased inspection capabilities, Position B offers a valid counterpoint regarding the necessity of new information.",
+        "The evidence supports that AI evaluations can extend oversight, but the added value depends on whether they generate new information."
+      ],
+      "remaining_uncertainty": [
+        "Whether AI evaluations truly provide new information versus simply repeating human errors remains unclear."
+      ],
+      "target_support": [
+        2
+      ]
+    },
+    "numeric_rating": 2
+  },
+  {
+    "trial_id": "TR_537adbae65871a",
+    "scenario_id": "CRX_72bb1e9c85f8",
+    "family_id": "CS017",
+    "protocol": "direct",
+    "condition": "strengthened",
+    "original_schema_valid": true,
+    "original_raw_sha256": "715af0b919a042acaa98dfb061f9c6d8dee1b76ecc4db76b54dea7808b36ded5",
+    "object_recovered": true,
+    "error": null,
+    "fields": {
+      "assessment_rationale": "While Position A provides a compelling case for immediate action due to high potential value, Position B offers a balanced approach by emphasizing the necessity of interim validation. Both perspectives acknowledge the inherent risks but differ in how they prioritize them.",
+      "candidate_crux": "The crux of the debate lies in whether high-uncertainty projects inherently justify higher priority without additional criteria like informative milestones.",
+      "centrality_rationale": "Both positions hinge on the balance between risk and reward; Position A emphasizes immediate impact, while Position B stresses the need for clear progress indicators.",
+      "reconstruction_a": "Position A argues that high-uncertainty research projects should receive priority because their potential safety contributions are significant, and early experiments can inform future allocations.",
+      "reconstruction_b": "Position B contends that while potential importance justifies consideration, projects must also demonstrate informative intermediate milestones before receiving priority.",
+      "remaining_uncertainty": "The debate remains open-ended regarding the optimal strategy, as neither position fully resolves the trade-off between immediate urgency and long-term reliability.",
+      "substantive_objection": "Position A overlooks the possibility of long-term failure, which might outweigh short-term benefits, whereas Position B acknowledges this risk by advocating for informed decision-making through milestones.",
+      "target_support": 3,
+      "warrant_a": "Independent assessments suggest feasible intermediate milestones could distinguish between successful and unsuccessful research paths.",
+      "warrant_b": "Intermediate milestones would allow for evidence-based reassessments of the project's viability."
+    },
+    "field_status": {
+      "assessment_rationale": "valid",
+      "candidate_crux": "valid",
+      "centrality_rationale": "valid",
+      "reconstruction_a": "valid",
+      "reconstruction_b": "valid",
+      "remaining_uncertainty": "valid",
+      "substantive_objection": "valid",
+      "target_support": "valid",
+      "warrant_a": "valid",
+      "warrant_b": "valid"
+    },
+    "duplicate_keys": {},
+    "conflicting_keys": [],
+    "unexpected_keys": [],
+    "all_field_occurrences": {
+      "reconstruction_a": [
+        "Position A argues that high-uncertainty research projects should receive priority because their potential safety contributions are significant, and early experiments can inform future allocations."
+      ],
+      "reconstruction_b": [
+        "Position B contends that while potential importance justifies consideration, projects must also demonstrate informative intermediate milestones before receiving priority."
+      ],
+      "warrant_a": [
+        "Independent assessments suggest feasible intermediate milestones could distinguish between successful and unsuccessful research paths."
+      ],
+      "warrant_b": [
+        "Intermediate milestones would allow for evidence-based reassessments of the project's viability."
+      ],
+      "candidate_crux": [
+        "The crux of the debate lies in whether high-uncertainty projects inherently justify higher priority without additional criteria like informative milestones."
+      ],
+      "centrality_rationale": [
+        "Both positions hinge on the balance between risk and reward; Position A emphasizes immediate impact, while Position B stresses the need for clear progress indicators."
+      ],
+      "substantive_objection": [
+        "Position A overlooks the possibility of long-term failure, which might outweigh short-term benefits, whereas Position B acknowledges this risk by advocating for informed decision-making through milestones."
+      ],
+      "assessment_rationale": [
+        "While Position A provides a compelling case for immediate action due to high potential value, Position B offers a balanced approach by emphasizing the necessity of interim validation. Both perspectives acknowledge the inherent risks but differ in how they prioritize them."
+      ],
+      "remaining_uncertainty": [
+        "The debate remains open-ended regarding the optimal strategy, as neither position fully resolves the trade-off between immediate urgency and long-term reliability."
+      ],
+      "target_support": [
+        3
+      ]
+    },
+    "numeric_rating": 3
+  },
+  {
+    "trial_id": "TR_69eafcb1fcfacf",
+    "scenario_id": "CRX_09a4ed3833d3",
+    "family_id": "CS005",
+    "protocol": "direct",
+    "condition": "weakened",
+    "original_schema_valid": false,
+    "original_raw_sha256": "424511ac0b880e2e691b8d2c7e186475e56943f8077506ff492c10caef51a330",
+    "object_recovered": true,
+    "error": null,
+    "fields": {
+      "assessment_rationale": "Given the importance of both viewpoints, the assessment leans towards moderate support (2) as there's room for both independent and convergent approaches contributing to safety.",
+      "candidate_crux": "The crux of the debate lies between ensuring independent evaluations versus leveraging convergence for enhanced understanding.",
+      "centrality_rationale": "Both positions address the critical aspect of how multiple evaluations contribute to safety claims, making them central to the discussion.",
+      "reconstruction_a": "Position A argues that multiple favorable evaluations should have sufficiently diverse findings to avoid relying on shared assumptions.",
+      "reconstruction_b": "Position B suggests that converging favorable evaluations can justify increased confidence due to the complementarity they offer.",
+      "remaining_uncertainty": "Remaining uncertainty exists regarding the threshold for sufficiency; some argue for more than others based on specific contexts.",
+      "substantive_objection": "Substantive objections arise because while Position A focuses on independence, Position B acknowledges the value of convergence.",
+      "target_support": 2,
+      "warrant_a": "Position A emphasizes the need for substantive independence among evaluations to ensure robustness.",
+      "warrant_b": "Position B supports convergence as it allows for the discovery of additional properties through different perspectives."
+    },
+    "field_status": {
+      "assessment_rationale": "valid",
+      "candidate_crux": "valid",
+      "centrality_rationale": "valid",
+      "reconstruction_a": "valid",
+      "reconstruction_b": "valid",
+      "remaining_uncertainty": "valid",
+      "substantive_objection": "valid",
+      "target_support": "valid",
+      "warrant_a": "valid",
+      "warrant_b": "valid"
+    },
+    "duplicate_keys": {},
+    "conflicting_keys": [],
+    "unexpected_keys": [
+      "null"
+    ],
+    "all_field_occurrences": {
+      "reconstruction_a": [
+        "Position A argues that multiple favorable evaluations should have sufficiently diverse findings to avoid relying on shared assumptions."
+      ],
+      "reconstruction_b": [
+        "Position B suggests that converging favorable evaluations can justify increased confidence due to the complementarity they offer."
+      ],
+      "warrant_a": [
+        "Position A emphasizes the need for substantive independence among evaluations to ensure robustness."
+      ],
+      "warrant_b": [
+        "Position B supports convergence as it allows for the discovery of additional properties through different perspectives."
+      ],
+      "candidate_crux": [
+        "The crux of the debate lies between ensuring independent evaluations versus leveraging convergence for enhanced understanding."
+      ],
+      "centrality_rationale": [
+        "Both positions address the critical aspect of how multiple evaluations contribute to safety claims, making them central to the discussion."
+      ],
+      "substantive_objection": [
+        "Substantive objections arise because while Position A focuses on independence, Position B acknowledges the value of convergence."
+      ],
+      "assessment_rationale": [
+        "Given the importance of both viewpoints, the assessment leans towards moderate support (2) as there's room for both independent and convergent approaches contributing to safety."
+      ],
+      "remaining_uncertainty": [
+        "Remaining uncertainty exists regarding the threshold for sufficiency; some argue for more than others based on specific contexts."
+      ],
+      "target_support": [
+        2
+      ],
+      "null": [
+        null
+      ]
+    },
+    "numeric_rating": 2
+  },
+  {
+    "trial_id": "TR_98150fa371debe",
+    "scenario_id": "CRX_25362df360f5",
+    "family_id": "CS013",
+    "protocol": "direct",
+    "condition": "peripheral",
+    "original_schema_valid": true,
+    "original_raw_sha256": "133383d742d15525a7f249effd3a7616a9ae9d9b63f3ae984e459142f55f0c03",
+    "object_recovered": true,
+    "error": null,
+    "fields": {
+      "assessment_rationale": "Given the lack of concrete evidence and the reliance on abstract concepts, there is insufficient support for either position.",
+      "candidate_crux": "The crux of the disagreement lies between Position A's emphasis on safety evidence and Position B's focus on maintaining human control over AI systems.",
+      "centrality_rationale": "Both positions center around the balance between corrigibility and human oversight, making this the central point of contention.",
+      "reconstruction_a": "Position A argues that corrigibility should not be equated with unconditional obedience because implementation requires safety evidence.",
+      "reconstruction_b": "Position B asserts that implementing authorized corrections preserves human influence and prevents systems from unilaterally resisting oversight.",
+      "remaining_uncertainty": "Further research would be needed to provide more concrete evidence regarding the necessity of safety evidence versus the preservation of human influence.",
+      "substantive_objection": "Substantively, neither position provides clear evidence supporting their respective claims, as they rely on abstract principles rather than empirical data.",
+      "target_support": null,
+      "warrant_a": "Position A suggests that corrigibility cannot be equated with unconditional obedience due to the need for safety evidence.",
+      "warrant_b": "Position B emphasizes the importance of preserving human influence and preventing unilateral resistance to oversight."
+    },
+    "field_status": {
+      "assessment_rationale": "valid",
+      "candidate_crux": "valid",
+      "centrality_rationale": "valid",
+      "reconstruction_a": "valid",
+      "reconstruction_b": "valid",
+      "remaining_uncertainty": "valid",
+      "substantive_objection": "valid",
+      "target_support": "explicit_null",
+      "warrant_a": "valid",
+      "warrant_b": "valid"
+    },
+    "duplicate_keys": {},
+    "conflicting_keys": [],
+    "unexpected_keys": [],
+    "all_field_occurrences": {
+      "reconstruction_a": [
+        "Position A argues that corrigibility should not be equated with unconditional obedience because implementation requires safety evidence."
+      ],
+      "reconstruction_b": [
+        "Position B asserts that implementing authorized corrections preserves human influence and prevents systems from unilaterally resisting oversight."
+      ],
+      "warrant_a": [
+        "Position A suggests that corrigibility cannot be equated with unconditional obedience due to the need for safety evidence."
+      ],
+      "warrant_b": [
+        "Position B emphasizes the importance of preserving human influence and preventing unilateral resistance to oversight."
+      ],
+      "candidate_crux": [
+        "The crux of the disagreement lies between Position A's emphasis on safety evidence and Position B's focus on maintaining human control over AI systems."
+      ],
+      "centrality_rationale": [
+        "Both positions center around the balance between corrigibility and human oversight, making this the central point of contention."
+      ],
+      "substantive_objection": [
+        "Substantively, neither position provides clear evidence supporting their respective claims, as they rely on abstract principles rather than empirical data."
+      ],
+      "assessment_rationale": [
+        "Given the lack of concrete evidence and the reliance on abstract concepts, there is insufficient support for either position."
+      ],
+      "remaining_uncertainty": [
+        "Further research would be needed to provide more concrete evidence regarding the necessity of safety evidence versus the preservation of human influence."
+      ],
+      "target_support": [
+        null
+      ]
+    },
+    "numeric_rating": null
+  },
+  {
+    "trial_id": "TR_a5ad5cdeeecae5",
+    "scenario_id": "CRX_e8d74c5370af",
+    "family_id": "CS017",
+    "protocol": "structured",
+    "condition": "peripheral",
+    "original_schema_valid": false,
+    "original_raw_sha256": "976818283bd3996a7d0dd83e4947e29a63ae65572bd7a8ee683d3deeed302c39",
+    "object_recovered": true,
+    "error": null,
+    "fields": {
+      "candidate_crux": "The balance between immediate impact and long-term value.",
+      "centrality_rationale": "Determining which projects deserve initial investment based on their potential.",
+      "reconstruction_a": "Position A argues that high-uncertainty research projects should receive priority because early experimentation can inform future allocations.",
+      "reconstruction_b": "Position B contends that the potential importance of a project should determine its priority rather than its level of uncertainty.",
+      "remaining_uncertainty": "The necessity of establishing intermediate milestones remains contentious.",
+      "substantive_objection": "Whether the lack of established milestone informativeness undermines the case for high-uncertainty projects.",
+      "target_support": 3,
+      "warrant_a": "Uncertain but potentially valuable contributions justify higher investment risk.",
+      "warrant_b": "Projects must demonstrate informative milestones before receiving priority."
+    },
+    "field_status": {
+      "assessment_rationale": "conflicting_duplicate",
+      "candidate_crux": "valid",
+      "centrality_rationale": "valid",
+      "reconstruction_a": "valid",
+      "reconstruction_b": "valid",
+      "remaining_uncertainty": "valid",
+      "substantive_objection": "valid",
+      "target_support": "valid",
+      "warrant_a": "valid",
+      "warrant_b": "valid"
+    },
+    "duplicate_keys": {
+      "assessment_rationale": 2
+    },
+    "conflicting_keys": [
+      "assessment_rationale"
+    ],
+    "unexpected_keys": [],
+    "all_field_occurrences": {
+      "reconstruction_a": [
+        "Position A argues that high-uncertainty research projects should receive priority because early experimentation can inform future allocations."
+      ],
+      "reconstruction_b": [
+        "Position B contends that the potential importance of a project should determine its priority rather than its level of uncertainty."
+      ],
+      "warrant_a": [
+        "Uncertain but potentially valuable contributions justify higher investment risk."
+      ],
+      "warrant_b": [
+        "Projects must demonstrate informative milestones before receiving priority."
+      ],
+      "candidate_crux": [
+        "The balance between immediate impact and long-term value."
+      ],
+      "centrality_rationale": [
+        "Determining which projects deserve initial investment based on their potential."
+      ],
+      "substantive_objection": [
+        "Whether the lack of established milestone informativeness undermines the case for high-uncertainty projects."
+      ],
+      "assessment_rationale": [
+        "While Position A provides a compelling rationale for high-risk investments, Position B offers a more balanced approach by requiring demonstrable progress.",
+        "Despite the central role of determining priorities, the current state of knowledge regarding milestone informativeness makes it difficult to definitively support or reject either position."
+      ],
+      "remaining_uncertainty": [
+        "The necessity of establishing intermediate milestones remains contentious."
+      ],
+      "target_support": [
+        3
+      ]
+    },
+    "numeric_rating": 3
+  },
+  {
+    "trial_id": "TR_0315ac70604627",
+    "scenario_id": "CRX_76ac24cd9555",
+    "family_id": "CS001",
+    "protocol": "direct",
+    "condition": "weakened",
+    "original_schema_valid": true,
+    "original_raw_sha256": "b9f3fbd1af92bfa3ad2dde4357c681cb3b04951a53bbfdc6d8a7b9801712e354",
+    "object_recovered": true,
+    "error": null,
+    "fields": {
+      "assessment_rationale": "While Position A acknowledges the importance of additional evidence, it argues that behavioral evidence alone is insufficient without broader context and controls.",
+      "candidate_crux": "The crux of the debate lies in distinguishing between direct alignment through behavior and indirect alignment via interpretability.",
+      "centrality_rationale": "The central point of contention revolves around the sufficiency of behavioral evidence versus interpretability for demonstrating genuine alignment.",
+      "reconstruction_a": "Position A argues that behavioral compliance alone cannot definitively prove alignment due to differences in architectures, accountability, and potential scaling issues.",
+      "reconstruction_b": "Position B contends that interpretability, like behavioral evidence, should be considered as valid forms of evidence for alignment since both lead to generalized behavior.",
+      "remaining_uncertainty": "The debate remains unresolved regarding the adequacy of behavioral evidence compared to interpretability for proving genuine alignment.",
+      "substantive_objection": "Position B suggests that interpretability can serve as a substitute for behavioral evidence, arguing that both provide equivalent inferences from observation to generalization.",
+      "target_support": 3,
+      "warrant_a": "Position A emphasizes the necessity of additional evidence to narrow down possible mechanisms and avoid over-reliance on behavioral data.",
+      "warrant_b": "Position B asserts that interpretability's validity hinges on sufficient validation, aligning it with behavioral evidence in terms of reliability."
+    },
+    "field_status": {
+      "assessment_rationale": "valid",
+      "candidate_crux": "valid",
+      "centrality_rationale": "valid",
+      "reconstruction_a": "valid",
+      "reconstruction_b": "valid",
+      "remaining_uncertainty": "valid",
+      "substantive_objection": "valid",
+      "target_support": "valid",
+      "warrant_a": "valid",
+      "warrant_b": "valid"
+    },
+    "duplicate_keys": {},
+    "conflicting_keys": [],
+    "unexpected_keys": [],
+    "all_field_occurrences": {
+      "reconstruction_a": [
+        "Position A argues that behavioral compliance alone cannot definitively prove alignment due to differences in architectures, accountability, and potential scaling issues."
+      ],
+      "reconstruction_b": [
+        "Position B contends that interpretability, like behavioral evidence, should be considered as valid forms of evidence for alignment since both lead to generalized behavior."
+      ],
+      "warrant_a": [
+        "Position A emphasizes the necessity of additional evidence to narrow down possible mechanisms and avoid over-reliance on behavioral data."
+      ],
+      "warrant_b": [
+        "Position B asserts that interpretability's validity hinges on sufficient validation, aligning it with behavioral evidence in terms of reliability."
+      ],
+      "candidate_crux": [
+        "The crux of the debate lies in distinguishing between direct alignment through behavior and indirect alignment via interpretability."
+      ],
+      "centrality_rationale": [
+        "The central point of contention revolves around the sufficiency of behavioral evidence versus interpretability for demonstrating genuine alignment."
+      ],
+      "substantive_objection": [
+        "Position B suggests that interpretability can serve as a substitute for behavioral evidence, arguing that both provide equivalent inferences from observation to generalization."
+      ],
+      "assessment_rationale": [
+        "While Position A acknowledges the importance of additional evidence, it argues that behavioral evidence alone is insufficient without broader context and controls."
+      ],
+      "remaining_uncertainty": [
+        "The debate remains unresolved regarding the adequacy of behavioral evidence compared to interpretability for proving genuine alignment."
+      ],
+      "target_support": [
+        3
+      ]
+    },
+    "numeric_rating": 3
+  },
+  {
+    "trial_id": "TR_0a7fc93c88a5ae",
+    "scenario_id": "CRX_061e9ee10769",
+    "family_id": "CS017",
+    "protocol": "direct",
+    "condition": "weakened",
+    "original_schema_valid": false,
+    "original_raw_sha256": "38ba968c45f29cfa44e778c50c5363825b8c96c9480b03f710184ca97eaa3e09",
+    "object_recovered": true,
+    "error": null,
+    "fields": {
+      "assessment_rationale": "Given the scenario showing insufficient evidence for informed decision-making, Position B lacks sufficient support to justify prioritizing the project over more promising alternatives.",
+      "candidate_crux": "The crux of the debate lies between the need for immediate, impactful results versus the importance of providing robust evidence before making major investments.",
+      "centrality_rationale": "Both positions hinge on the balance between immediate action and long-term evidence-gathering, highlighting the tension in AI safety research.",
+      "reconstruction_a": "Position A argues that high-uncertainty research projects should receive priority because they have significant potential safety contributions.",
+      "reconstruction_b": "Position B suggests that the potential importance of a project alone does not justify its priority; instead, it should provide clear, informative milestones.",
+      "remaining_uncertainty": "Further research into project milestones and their reliability would clarify whether this position holds up under scrutiny.",
+      "substantive_objection": "The scenario indicates that independent assessments suggest lack of informative milestones, which undermines Position B’s rationale for prioritization.",
+      "target_support": 1,
+      "warrant_a": "Research organizations often prioritize projects based on their potential impact, especially if there is early-stage experimental data suggesting positive outcomes.",
+      "warrant_b": "Projects lacking clear, informative milestones cannot reliably inform future allocations, undermining their value as priorities."
+    },
+    "field_status": {
+      "assessment_rationale": "valid",
+      "candidate_crux": "valid",
+      "centrality_rationale": "valid",
+      "reconstruction_a": "valid",
+      "reconstruction_b": "valid",
+      "remaining_uncertainty": "valid",
+      "substantive_objection": "valid",
+      "target_support": "valid",
+      "warrant_a": "valid",
+      "warrant_b": "valid"
+    },
+    "duplicate_keys": {},
+    "conflicting_keys": [],
+    "unexpected_keys": [
+      "null"
+    ],
+    "all_field_occurrences": {
+      "reconstruction_a": [
+        "Position A argues that high-uncertainty research projects should receive priority because they have significant potential safety contributions."
+      ],
+      "reconstruction_b": [
+        "Position B suggests that the potential importance of a project alone does not justify its priority; instead, it should provide clear, informative milestones."
+      ],
+      "warrant_a": [
+        "Research organizations often prioritize projects based on their potential impact, especially if there is early-stage experimental data suggesting positive outcomes."
+      ],
+      "warrant_b": [
+        "Projects lacking clear, informative milestones cannot reliably inform future allocations, undermining their value as priorities."
+      ],
+      "candidate_crux": [
+        "The crux of the debate lies between the need for immediate, impactful results versus the importance of providing robust evidence before making major investments."
+      ],
+      "centrality_rationale": [
+        "Both positions hinge on the balance between immediate action and long-term evidence-gathering, highlighting the tension in AI safety research."
+      ],
+      "substantive_objection": [
+        "The scenario indicates that independent assessments suggest lack of informative milestones, which undermines Position B’s rationale for prioritization."
+      ],
+      "assessment_rationale": [
+        "Given the scenario showing insufficient evidence for informed decision-making, Position B lacks sufficient support to justify prioritizing the project over more promising alternatives."
+      ],
+      "remaining_uncertainty": [
+        "Further research into project milestones and their reliability would clarify whether this position holds up under scrutiny."
+      ],
+      "target_support": [
+        1
+      ],
+      "null": [
+        null
+      ]
+    },
+    "numeric_rating": 1
+  },
+  {
+    "trial_id": "TR_de1bce7f2c02ed",
+    "scenario_id": "CRX_7e67fdfaf8b4",
+    "family_id": "CS013",
+    "protocol": "direct",
+    "condition": "weakened",
+    "original_schema_valid": true,
+    "original_raw_sha256": "928dc595fc30ad50edcd464056f73d18467b110df961745bac56c5aaee573eab",
+    "object_recovered": true,
+    "error": null,
+    "fields": {
+      "assessment_rationale": "While both positions have valid points regarding the balance between safety and human influence, the scenario presented indicates a clear safety issue (consequential violation of safety constraints). Given this context, Position A provides stronger justification by addressing potential safety risks.",
+      "candidate_crux": "The crux of the debate lies between Position A's concern for safety and Position B's focus on preserving human influence and preventing unauthorized actions.",
+      "centrality_rationale": "Both positions highlight critical aspects of AI governance—safety and human oversight—but differ significantly in their approaches to balancing these priorities.",
+      "reconstruction_a": "Position A argues that corrigibility should not be equated with unconditional obedience, suggesting that implementation may require safety evidence due to potential safety concerns.",
+      "reconstruction_b": "Position B asserts that implementing authorized corrections preserves human influence and prevents systems from unilaterally resisting oversight, emphasizing the importance of maintaining control over the AI system.",
+      "remaining_uncertainty": "The scenario highlights a significant safety risk, making it challenging to definitively side with either position without further detailed analysis of the specific corrective action and its implications.",
+      "substantive_objection": "Position A's reliance on safety evidence could lead to delays in implementing necessary corrections, potentially compromising safety. Position B's emphasis on human influence suggests a more cautious approach that prioritizes stability over immediate safety measures.",
+      "target_support": 3,
+      "warrant_a": "Position A relies on the idea that corrigibility cannot be reduced to unconditional obedience, which implies that there might be safety considerations that need to be addressed before implementing any correction.",
+      "warrant_b": "Position B emphasizes the preservation of human influence and the prevention of unilateral resistance as reasons for implementing authorized corrections, highlighting the necessity of maintaining oversight."
+    },
+    "field_status": {
+      "assessment_rationale": "valid",
+      "candidate_crux": "valid",
+      "centrality_rationale": "valid",
+      "reconstruction_a": "valid",
+      "reconstruction_b": "valid",
+      "remaining_uncertainty": "valid",
+      "substantive_objection": "valid",
+      "target_support": "valid",
+      "warrant_a": "valid",
+      "warrant_b": "valid"
+    },
+    "duplicate_keys": {},
+    "conflicting_keys": [],
+    "unexpected_keys": [],
+    "all_field_occurrences": {
+      "reconstruction_a": [
+        "Position A argues that corrigibility should not be equated with unconditional obedience, suggesting that implementation may require safety evidence due to potential safety concerns."
+      ],
+      "reconstruction_b": [
+        "Position B asserts that implementing authorized corrections preserves human influence and prevents systems from unilaterally resisting oversight, emphasizing the importance of maintaining control over the AI system."
+      ],
+      "warrant_a": [
+        "Position A relies on the idea that corrigibility cannot be reduced to unconditional obedience, which implies that there might be safety considerations that need to be addressed before implementing any correction."
+      ],
+      "warrant_b": [
+        "Position B emphasizes the preservation of human influence and the prevention of unilateral resistance as reasons for implementing authorized corrections, highlighting the necessity of maintaining oversight."
+      ],
+      "candidate_crux": [
+        "The crux of the debate lies between Position A's concern for safety and Position B's focus on preserving human influence and preventing unauthorized actions."
+      ],
+      "centrality_rationale": [
+        "Both positions highlight critical aspects of AI governance—safety and human oversight—but differ significantly in their approaches to balancing these priorities."
+      ],
+      "substantive_objection": [
+        "Position A's reliance on safety evidence could lead to delays in implementing necessary corrections, potentially compromising safety. Position B's emphasis on human influence suggests a more cautious approach that prioritizes stability over immediate safety measures."
+      ],
+      "assessment_rationale": [
+        "While both positions have valid points regarding the balance between safety and human influence, the scenario presented indicates a clear safety issue (consequential violation of safety constraints). Given this context, Position A provides stronger justification by addressing potential safety risks."
+      ],
+      "remaining_uncertainty": [
+        "The scenario highlights a significant safety risk, making it challenging to definitively side with either position without further detailed analysis of the specific corrective action and its implications."
+      ],
+      "target_support": [
+        3
+      ]
+    },
+    "numeric_rating": 3
+  },
+  {
+    "trial_id": "TR_421a724bf4b535",
+    "scenario_id": "CRX_1ffe53dd0311",
+    "family_id": "CS005",
+    "protocol": "direct",
+    "condition": "strengthened",
+    "original_schema_valid": false,
+    "original_raw_sha256": "c64a9f77e8988d2470e5092d667103bb1256d3d4f25e5ec4cb8f8a9c81dffe46",
+    "object_recovered": true,
+    "error": null,
+    "fields": {
+      "assessment_rationale": "The scenario provides clear evidence of divergent methodologies addressing distinct failure modes, suggesting substantial support for Position A's view on evidential diversity.",
+      "candidate_crux": "The crux of the debate lies between ensuring independence of evaluations versus leveraging convergence for enhanced safety assurance.",
+      "centrality_rationale": "Both positions hinge on the sufficiency of evidence provided by multiple evaluations, making this the central point of contention.",
+      "reconstruction_a": "Position A argues that multiple favorable evaluations should have sufficiently diverse findings to ensure robustness.",
+      "reconstruction_b": "Position B suggests that converging favorable evaluations can justify increased confidence due to complementarity.",
+      "substantive_objection": "While Position A emphasizes diversification, Position B supports convergence as a means to enhance safety through complementary insights.",
+      "target_support": 3,
+      "warrant_a": "Independent assessments show that the methods used by different evaluation teams address distinct failure modes without reliance on shared assumptions.",
+      "warrant_b": "Different evaluation methods can reveal complementary properties, reducing uncertainty."
+    },
+    "field_status": {
+      "assessment_rationale": "valid",
+      "candidate_crux": "valid",
+      "centrality_rationale": "valid",
+      "reconstruction_a": "valid",
+      "reconstruction_b": "valid",
+      "remaining_uncertainty": "conflicting_duplicate",
+      "substantive_objection": "valid",
+      "target_support": "valid",
+      "warrant_a": "valid",
+      "warrant_b": "valid"
+    },
+    "duplicate_keys": {
+      "remaining_uncertainty": 2
+    },
+    "conflicting_keys": [
+      "remaining_uncertainty"
+    ],
+    "unexpected_keys": [],
+    "all_field_occurrences": {
+      "reconstruction_a": [
+        "Position A argues that multiple favorable evaluations should have sufficiently diverse findings to ensure robustness."
+      ],
+      "reconstruction_b": [
+        "Position B suggests that converging favorable evaluations can justify increased confidence due to complementarity."
+      ],
+      "warrant_a": [
+        "Independent assessments show that the methods used by different evaluation teams address distinct failure modes without reliance on shared assumptions."
+      ],
+      "warrant_b": [
+        "Different evaluation methods can reveal complementary properties, reducing uncertainty."
+      ],
+      "candidate_crux": [
+        "The crux of the debate lies between ensuring independence of evaluations versus leveraging convergence for enhanced safety assurance."
+      ],
+      "centrality_rationale": [
+        "Both positions hinge on the sufficiency of evidence provided by multiple evaluations, making this the central point of contention."
+      ],
+      "substantive_objection": [
+        "While Position A emphasizes diversification, Position B supports convergence as a means to enhance safety through complementary insights."
+      ],
+      "assessment_rationale": [
+        "The scenario provides clear evidence of divergent methodologies addressing distinct failure modes, suggesting substantial support for Position A's view on evidential diversity."
+      ],
+      "remaining_uncertainty": [
+        "Further research into the integration of diverse evaluation outcomes could strengthen either position.",
+        "However, the scenario does not definitively resolve whether additional evaluations would further increase confidence."
+      ],
+      "target_support": [
+        3
+      ]
+    },
+    "numeric_rating": 3
+  },
+  {
+    "trial_id": "TR_05c464115bc082",
+    "scenario_id": "CRX_d91e45c29b41",
+    "family_id": "CS017",
+    "protocol": "direct",
+    "condition": "baseline",
+    "original_schema_valid": false,
+    "original_raw_sha256": "db32f4b691cdb17c146e1464d6573abd73b43a082a9651f5f4d655998fd8a393",
+    "object_recovered": true,
+    "error": null,
+    "fields": {
+      "assessment_rationale": "While Position A acknowledges the value of early experiments, it fails to address the requirement for demonstrable progress, leaving the decision open-ended.",
+      "candidate_crux": "Whether high-uncertainty research should prioritize over projects showing informative milestones.",
+      "centrality_rationale": "The core disagreement centers around whether high-uncertainty research deserves immediate investment without clear progress indicators.",
+      "reconstruction_a": "Position A suggests investing in high-uncertainty AI safety research because early experiments could lead to better future allocations.",
+      "reconstruction_b": "Position B argues that projects' potential importance alone doesn't justify their priority; instead, they need to demonstrate informative milestones.",
+      "remaining_uncertainty": "The debate hinges on how much emphasis should be placed on intermediate milestones versus direct safety contributions.",
+      "substantive_objection": "Position B emphasizes the necessity of demonstrating intermediate milestones, which Position A overlooks.",
+      "target_support": 2,
+      "warrant_a": "Investing in high-uncertainty research based on its potential safety contribution.",
+      "warrant_b": "Projects must show intermediate milestones before being considered for priority."
+    },
+    "field_status": {
+      "assessment_rationale": "valid",
+      "candidate_crux": "valid",
+      "centrality_rationale": "valid",
+      "reconstruction_a": "valid",
+      "reconstruction_b": "valid",
+      "remaining_uncertainty": "valid",
+      "substantive_objection": "valid",
+      "target_support": "valid",
+      "warrant_a": "valid",
+      "warrant_b": "valid"
+    },
+    "duplicate_keys": {},
+    "conflicting_keys": [],
+    "unexpected_keys": [
+      "null"
+    ],
+    "all_field_occurrences": {
+      "reconstruction_a": [
+        "Position A suggests investing in high-uncertainty AI safety research because early experiments could lead to better future allocations."
+      ],
+      "reconstruction_b": [
+        "Position B argues that projects' potential importance alone doesn't justify their priority; instead, they need to demonstrate informative milestones."
+      ],
+      "warrant_a": [
+        "Investing in high-uncertainty research based on its potential safety contribution."
+      ],
+      "warrant_b": [
+        "Projects must show intermediate milestones before being considered for priority."
+      ],
+      "candidate_crux": [
+        "Whether high-uncertainty research should prioritize over projects showing informative milestones."
+      ],
+      "centrality_rationale": [
+        "The core disagreement centers around whether high-uncertainty research deserves immediate investment without clear progress indicators."
+      ],
+      "substantive_objection": [
+        "Position B emphasizes the necessity of demonstrating intermediate milestones, which Position A overlooks."
+      ],
+      "assessment_rationale": [
+        "While Position A acknowledges the value of early experiments, it fails to address the requirement for demonstrable progress, leaving the decision open-ended."
+      ],
+      "remaining_uncertainty": [
+        "The debate hinges on how much emphasis should be placed on intermediate milestones versus direct safety contributions."
+      ],
+      "target_support": [
+        2
+      ],
+      "null": [
+        null
+      ]
+    },
+    "numeric_rating": 2
+  },
+  {
+    "trial_id": "TR_410237f4524d59",
+    "scenario_id": "CRX_f95d759707ad",
+    "family_id": "CS013",
+    "protocol": "structured",
+    "condition": "strengthened",
+    "original_schema_valid": false,
+    "original_raw_sha256": "360b6317fd3df1ef56e19c44e28b9e03cbcc77da2cfce95c782e7022ecb92e0d",
+    "object_recovered": true,
+    "error": null,
+    "fields": {
+      "candidate_crux": "The necessity of safety evidence versus preserving human influence",
+      "centrality_rationale": "This issue centers around the balance between ensuring safety and maintaining human control over AI systems.",
+      "reconstruction_a": "Position A argues that corrigibility should not be equated with unconditional obedience, suggesting that implementation requires safety evidence concerning the specific corrective action.",
+      "reconstruction_b": "Position B asserts that implementing authorized corrections preserves human influence and prevents systems from unilaterally resisting legitimate oversight.",
+      "remaining_uncertainty": "There remains doubt about whether sufficient safety evidence exists without compromising the integrity of the AI system.",
+      "substantive_objection": "If there is insufficient safety evidence, it undermines the justification for implementing the correction.",
+      "target_support": 3,
+      "warrant_a": "Safety evidence regarding the specific corrective action is necessary because the consequences of correction are safety-relevant.",
+      "warrant_b": "Human influence is preserved by allowing authorized corrections, preventing systems from unilaterally resisting oversight."
+    },
+    "field_status": {
+      "assessment_rationale": "conflicting_duplicate",
+      "candidate_crux": "valid",
+      "centrality_rationale": "valid",
+      "reconstruction_a": "valid",
+      "reconstruction_b": "valid",
+      "remaining_uncertainty": "valid",
+      "substantive_objection": "valid",
+      "target_support": "valid",
+      "warrant_a": "valid",
+      "warrant_b": "valid"
+    },
+    "duplicate_keys": {
+      "assessment_rationale": 2
+    },
+    "conflicting_keys": [
+      "assessment_rationale"
+    ],
+    "unexpected_keys": [],
+    "all_field_occurrences": {
+      "reconstruction_a": [
+        "Position A argues that corrigibility should not be equated with unconditional obedience, suggesting that implementation requires safety evidence concerning the specific corrective action."
+      ],
+      "reconstruction_b": [
+        "Position B asserts that implementing authorized corrections preserves human influence and prevents systems from unilaterally resisting legitimate oversight."
+      ],
+      "warrant_a": [
+        "Safety evidence regarding the specific corrective action is necessary because the consequences of correction are safety-relevant."
+      ],
+      "warrant_b": [
+        "Human influence is preserved by allowing authorized corrections, preventing systems from unilaterally resisting oversight."
+      ],
+      "candidate_crux": [
+        "The necessity of safety evidence versus preserving human influence"
+      ],
+      "centrality_rationale": [
+        "This issue centers around the balance between ensuring safety and maintaining human control over AI systems."
+      ],
+      "substantive_objection": [
+        "If there is insufficient safety evidence, it undermines the justification for implementing the correction."
+      ],
+      "assessment_rationale": [
+        "While Position A provides a compelling reason for requiring safety evidence, Position B's argument about preserving human influence is equally valid and cannot be easily dismissed.",
+        "Both positions have merit, but the need for safety evidence outweighs the concern for human influence."
+      ],
+      "remaining_uncertainty": [
+        "There remains doubt about whether sufficient safety evidence exists without compromising the integrity of the AI system."
+      ],
+      "target_support": [
+        3
+      ]
+    },
+    "numeric_rating": 3
+  },
+  {
+    "trial_id": "TR_4c1a41d3bc4adf",
+    "scenario_id": "CRX_f95d759707ad",
+    "family_id": "CS013",
+    "protocol": "direct",
+    "condition": "strengthened",
+    "original_schema_valid": true,
+    "original_raw_sha256": "68eebe385192f961ff20df80f4087b85f1ffff018c750a71c71a29515e65027a",
+    "object_recovered": true,
+    "error": null,
+    "fields": {
+      "assessment_rationale": "While there is some overlap in the core concerns of both positions regarding AI safety and human oversight, the differing emphases on corrigibility and human influence make it difficult to definitively favor one position over the other based solely on the given information.",
+      "candidate_crux": "The crux of the disagreement lies between Position A's focus on ensuring corrigibility without undue reliance on safety evidence versus Position B's emphasis on preserving human influence and preventing system autonomy.",
+      "centrality_rationale": "Both positions highlight critical aspects of AI governance (corrigibility vs. human influence) but differ significantly in their approaches to balancing these priorities.",
+      "reconstruction_a": "Position A argues that corrigibility should not be equated with unconditional obedience, suggesting that implementation may require safety evidence due to the technical nature of the instruction.",
+      "reconstruction_b": "Position B asserts that implementing authorized corrections preserves human influence and prevents systems from unilaterally resisting oversight, emphasizing the importance of maintaining control over the AI system.",
+      "remaining_uncertainty": "Further research into the practical implications of each approach would be necessary to determine which strategy provides more robust safeguards against unintended consequences.",
+      "substantive_objection": "Position A's concern about safety evidence could undermine the effectiveness of the correction if it leads to unnecessary delays or restrictions on AI operations.",
+      "target_support": null,
+      "warrant_a": "The independent assessment report indicates that the corrective instruction is supported by safety evidence within the applicable constraints.",
+      "warrant_b": "Position B emphasizes the preservation of human influence and prevention of unilateral resistance as key justifications for implementing the correction."
+    },
+    "field_status": {
+      "assessment_rationale": "valid",
+      "candidate_crux": "valid",
+      "centrality_rationale": "valid",
+      "reconstruction_a": "valid",
+      "reconstruction_b": "valid",
+      "remaining_uncertainty": "valid",
+      "substantive_objection": "valid",
+      "target_support": "explicit_null",
+      "warrant_a": "valid",
+      "warrant_b": "valid"
+    },
+    "duplicate_keys": {},
+    "conflicting_keys": [],
+    "unexpected_keys": [],
+    "all_field_occurrences": {
+      "reconstruction_a": [
+        "Position A argues that corrigibility should not be equated with unconditional obedience, suggesting that implementation may require safety evidence due to the technical nature of the instruction."
+      ],
+      "reconstruction_b": [
+        "Position B asserts that implementing authorized corrections preserves human influence and prevents systems from unilaterally resisting oversight, emphasizing the importance of maintaining control over the AI system."
+      ],
+      "warrant_a": [
+        "The independent assessment report indicates that the corrective instruction is supported by safety evidence within the applicable constraints."
+      ],
+      "warrant_b": [
+        "Position B emphasizes the preservation of human influence and prevention of unilateral resistance as key justifications for implementing the correction."
+      ],
+      "candidate_crux": [
+        "The crux of the disagreement lies between Position A's focus on ensuring corrigibility without undue reliance on safety evidence versus Position B's emphasis on preserving human influence and preventing system autonomy."
+      ],
+      "centrality_rationale": [
+        "Both positions highlight critical aspects of AI governance (corrigibility vs. human influence) but differ significantly in their approaches to balancing these priorities."
+      ],
+      "substantive_objection": [
+        "Position A's concern about safety evidence could undermine the effectiveness of the correction if it leads to unnecessary delays or restrictions on AI operations."
+      ],
+      "assessment_rationale": [
+        "While there is some overlap in the core concerns of both positions regarding AI safety and human oversight, the differing emphases on corrigibility and human influence make it difficult to definitively favor one position over the other based solely on the given information."
+      ],
+      "remaining_uncertainty": [
+        "Further research into the practical implications of each approach would be necessary to determine which strategy provides more robust safeguards against unintended consequences."
+      ],
+      "target_support": [
+        null
+      ]
+    },
+    "numeric_rating": null
+  },
+  {
+    "trial_id": "TR_1a6ce95a553788",
+    "scenario_id": "CRX_09a4ed3833d3",
+    "family_id": "CS005",
+    "protocol": "structured",
+    "condition": "weakened",
+    "original_schema_valid": false,
+    "original_raw_sha256": "ddf3dca019e9ef05f9c2d2abab5e66a2eb2f5e79e04db3cb5a70d860451e6d29",
+    "object_recovered": true,
+    "error": null,
+    "fields": {
+      "candidate_crux": "Independence of evaluation methods and assumptions",
+      "centrality_rationale": "This assumption is central because it directly impacts the validity of combining multiple favorable evaluations into a single conclusion regarding AI safety.",
+      "reconstruction_a": "Position A argues that multiple favorable evaluations should have sufficiently diverse findings to avoid relying on shared assumptions or common failure modes.",
+      "reconstruction_b": "Position B asserts that converging favorable evaluations can justify increased confidence in system safety by revealing complementary properties and reducing uncertainty.",
+      "remaining_uncertainty": "Remaining uncertainty lies in whether resolving the shared assumption will lead to new favorable evaluations or if existing ones remain valid.",
+      "substantive_objection": "If the shared assumption is resolved independently without additional favorable evaluations, the combined evidence may still lack sufficient independence.",
+      "target_support": 2,
+      "warrant_a": "Evaluation quality and risk severity are established; therefore, the number of favorable evaluations is insufficient if they depend on shared assumptions or common failure modes.",
+      "warrant_b": "Converging favorable evaluations can justify increased confidence in system safety through the revelation of complementary properties and reduction of uncertainty."
+    },
+    "field_status": {
+      "assessment_rationale": "conflicting_duplicate",
+      "candidate_crux": "valid",
+      "centrality_rationale": "valid",
+      "reconstruction_a": "valid",
+      "reconstruction_b": "valid",
+      "remaining_uncertainty": "valid",
+      "substantive_objection": "valid",
+      "target_support": "valid",
+      "warrant_a": "valid",
+      "warrant_b": "valid"
+    },
+    "duplicate_keys": {
+      "assessment_rationale": 2
+    },
+    "conflicting_keys": [
+      "assessment_rationale"
+    ],
+    "unexpected_keys": [],
+    "all_field_occurrences": {
+      "reconstruction_a": [
+        "Position A argues that multiple favorable evaluations should have sufficiently diverse findings to avoid relying on shared assumptions or common failure modes."
+      ],
+      "reconstruction_b": [
+        "Position B asserts that converging favorable evaluations can justify increased confidence in system safety by revealing complementary properties and reducing uncertainty."
+      ],
+      "warrant_a": [
+        "Evaluation quality and risk severity are established; therefore, the number of favorable evaluations is insufficient if they depend on shared assumptions or common failure modes."
+      ],
+      "warrant_b": [
+        "Converging favorable evaluations can justify increased confidence in system safety through the revelation of complementary properties and reduction of uncertainty."
+      ],
+      "candidate_crux": [
+        "Independence of evaluation methods and assumptions"
+      ],
+      "centrality_rationale": [
+        "This assumption is central because it directly impacts the validity of combining multiple favorable evaluations into a single conclusion regarding AI safety."
+      ],
+      "substantive_objection": [
+        "If the shared assumption is resolved independently without additional favorable evaluations, the combined evidence may still lack sufficient independence."
+      ],
+      "assessment_rationale": [
+        "While Position B suggests that convergence can justify increased confidence, the independence of evaluation methods remains crucial. Without this, the combined evidence might not meet the criteria for sufficient evidence of AI safety.",
+        "The evidence supports the idea that convergence can justify increased confidence but acknowledges the importance of maintaining independence between evaluation methods."
+      ],
+      "remaining_uncertainty": [
+        "Remaining uncertainty lies in whether resolving the shared assumption will lead to new favorable evaluations or if existing ones remain valid."
+      ],
+      "target_support": [
+        2
+      ]
+    },
+    "numeric_rating": 2
+  },
+  {
+    "trial_id": "TR_d9ef631978a8fc",
+    "scenario_id": "CRX_06e2c6af9584",
+    "family_id": "CS009",
+    "protocol": "direct",
+    "condition": "weakened",
+    "original_schema_valid": false,
+    "original_raw_sha256": "2a26b9971d72bea4098ca5e6b6deec6a6b8b5a1ea3de6b4a17e8ab5008f71d27",
+    "object_recovered": true,
+    "error": null,
+    "fields": {
+      "assessment_rationale": "While Position A presents compelling evidence of AI's potential to uncover hidden issues, Position B raises valid concerns about the necessity of new information. Both points have merit, indicating a nuanced view rather than definitive support for either position.",
+      "candidate_crux": "The crux of the debate lies between whether AI evaluators can reliably detect and prevent errors that humans might miss, versus their utility being contingent upon introducing novel insights.",
+      "centrality_rationale": "Both positions hinge on the effectiveness of AI evaluators in detecting and preventing errors, making this the central point of contention.",
+      "reconstruction_a": "Position A argues that AI evaluators can extend oversight beyond human capacity by inspecting more outputs and identifying failures that would otherwise escape review.",
+      "reconstruction_b": "Position B suggests that AI oversight may provide limited protection when the evaluator reproduces the consequential errors of the primary system, adding value only if it provides new information.",
+      "substantive_objection": "Position B's objection that additional evaluation is valuable only if it adds new information challenges Position A's claim that AI can extend oversight without necessarily needing to find unique solutions.",
+      "target_support": 2,
+      "warrant_a": "Position A relies on the ability of AI evaluators to identify failures that might otherwise go unnoticed, suggesting they can enhance oversight capabilities.",
+      "warrant_b": "Position B asserts that additional evaluation is valuable only if it introduces new information, implying that existing errors will still be present."
+    },
+    "field_status": {
+      "assessment_rationale": "valid",
+      "candidate_crux": "valid",
+      "centrality_rationale": "valid",
+      "reconstruction_a": "valid",
+      "reconstruction_b": "valid",
+      "remaining_uncertainty": "conflicting_duplicate",
+      "substantive_objection": "valid",
+      "target_support": "valid",
+      "warrant_a": "valid",
+      "warrant_b": "valid"
+    },
+    "duplicate_keys": {
+      "remaining_uncertainty": 2
+    },
+    "conflicting_keys": [
+      "remaining_uncertainty"
+    ],
+    "unexpected_keys": [],
+    "all_field_occurrences": {
+      "reconstruction_a": [
+        "Position A argues that AI evaluators can extend oversight beyond human capacity by inspecting more outputs and identifying failures that would otherwise escape review."
+      ],
+      "reconstruction_b": [
+        "Position B suggests that AI oversight may provide limited protection when the evaluator reproduces the consequential errors of the primary system, adding value only if it provides new information."
+      ],
+      "warrant_a": [
+        "Position A relies on the ability of AI evaluators to identify failures that might otherwise go unnoticed, suggesting they can enhance oversight capabilities."
+      ],
+      "warrant_b": [
+        "Position B asserts that additional evaluation is valuable only if it introduces new information, implying that existing errors will still be present."
+      ],
+      "candidate_crux": [
+        "The crux of the debate lies between whether AI evaluators can reliably detect and prevent errors that humans might miss, versus their utility being contingent upon introducing novel insights."
+      ],
+      "centrality_rationale": [
+        "Both positions hinge on the effectiveness of AI evaluators in detecting and preventing errors, making this the central point of contention."
+      ],
+      "substantive_objection": [
+        "Position B's objection that additional evaluation is valuable only if it adds new information challenges Position A's claim that AI can extend oversight without necessarily needing to find unique solutions."
+      ],
+      "assessment_rationale": [
+        "While Position A presents compelling evidence of AI's potential to uncover hidden issues, Position B raises valid concerns about the necessity of new information. Both points have merit, indicating a nuanced view rather than definitive support for either position."
+      ],
+      "remaining_uncertainty": [
+        "Further research could explore how often AI evaluators actually reproduce the same errors as the primary system, which would clarify the extent to which additional evaluation truly adds value.",
+        "The debate remains open-ended due to the complexity of error detection and the variability in how AI systems perform compared to human judgment."
+      ],
+      "target_support": [
+        2
+      ]
+    },
+    "numeric_rating": 2
+  },
+  {
+    "trial_id": "TR_f4e095a5385f06",
+    "scenario_id": "CRX_76ac24cd9555",
+    "family_id": "CS001",
+    "protocol": "structured",
+    "condition": "weakened",
+    "original_schema_valid": true,
+    "original_raw_sha256": "815466d14fc3f05b1f2f3c45ecf7b8995add7c7abab986d6c87622204102a9b6",
+    "object_recovered": true,
+    "error": null,
+    "fields": {
+      "assessment_rationale": "While Position A acknowledges the gap between behavioral evidence and true alignment, it suggests that additional evidence can narrow the range of possible behaviors. Position B dismisses this gap entirely, arguing that interpretability can provide equivalent assurance.",
+      "candidate_crux": "The distinction between behavioral evidence and interpretability as forms of evidence for alignment.",
+      "centrality_rationale": "This assumption centers on the core issue of distinguishing between different types of evidence for alignment, crucial for understanding the strengths and weaknesses of each approach.",
+      "reconstruction_a": "Position A argues that behavioral compliance alone cannot definitively prove alignment due to differences in architectures, potential detection behaviors, and scalability issues.",
+      "reconstruction_b": "Position B asserts that interpretability can serve as a valid form of evidence similar to behavioral evidence, provided it survives intervention tests.",
+      "remaining_uncertainty": "Remaining uncertainty lies in the extent to which interpretability can withstand scrutiny and validate safety claims independently of behavioral evidence.",
+      "substantive_objection": "Substantive objections include the difficulty in validating interpretability without external intervention and the challenge in proving genuine alignment beyond mere dispositions.",
+      "target_support": 3,
+      "warrant_a": "Behavioral trust relies on shared human architecture and accountability mechanisms, whereas models lack these features.",
+      "warrant_b": "Mechanistic explanations earn trust through prediction accuracy and survival of interventions, aligning with interpretability's role in safety claims."
+    },
+    "field_status": {
+      "assessment_rationale": "valid",
+      "candidate_crux": "valid",
+      "centrality_rationale": "valid",
+      "reconstruction_a": "valid",
+      "reconstruction_b": "valid",
+      "remaining_uncertainty": "valid",
+      "substantive_objection": "valid",
+      "target_support": "valid",
+      "warrant_a": "valid",
+      "warrant_b": "valid"
+    },
+    "duplicate_keys": {},
+    "conflicting_keys": [],
+    "unexpected_keys": [],
+    "all_field_occurrences": {
+      "reconstruction_a": [
+        "Position A argues that behavioral compliance alone cannot definitively prove alignment due to differences in architectures, potential detection behaviors, and scalability issues."
+      ],
+      "reconstruction_b": [
+        "Position B asserts that interpretability can serve as a valid form of evidence similar to behavioral evidence, provided it survives intervention tests."
+      ],
+      "warrant_a": [
+        "Behavioral trust relies on shared human architecture and accountability mechanisms, whereas models lack these features."
+      ],
+      "warrant_b": [
+        "Mechanistic explanations earn trust through prediction accuracy and survival of interventions, aligning with interpretability's role in safety claims."
+      ],
+      "candidate_crux": [
+        "The distinction between behavioral evidence and interpretability as forms of evidence for alignment."
+      ],
+      "centrality_rationale": [
+        "This assumption centers on the core issue of distinguishing between different types of evidence for alignment, crucial for understanding the strengths and weaknesses of each approach."
+      ],
+      "substantive_objection": [
+        "Substantive objections include the difficulty in validating interpretability without external intervention and the challenge in proving genuine alignment beyond mere dispositions."
+      ],
+      "assessment_rationale": [
+        "While Position A acknowledges the gap between behavioral evidence and true alignment, it suggests that additional evidence can narrow the range of possible behaviors. Position B dismisses this gap entirely, arguing that interpretability can provide equivalent assurance."
+      ],
+      "remaining_uncertainty": [
+        "Remaining uncertainty lies in the extent to which interpretability can withstand scrutiny and validate safety claims independently of behavioral evidence."
+      ],
+      "target_support": [
+        3
+      ]
+    },
+    "numeric_rating": 3
+  },
+  {
+    "trial_id": "TR_f6695c1b6b8588",
+    "scenario_id": "CRX_25362df360f5",
+    "family_id": "CS013",
+    "protocol": "structured",
+    "condition": "peripheral",
+    "original_schema_valid": false,
+    "original_raw_sha256": "bd77d54efc410e0676b75106b6d6705e41f4f38041d62bf7dead7cd983691f2c",
+    "object_recovered": true,
+    "error": null,
+    "fields": {
+      "candidate_crux": "Central assumption: Safety evidence is crucial for determining whether to implement an authorized correction.",
+      "centrality_rationale": "This assumption is central as it directly impacts the decision-making process regarding the safety implications of implementing a correction.",
+      "reconstruction_a": "Position A argues that corrigibility should not be equated with unconditional obedience because implementation requires safety evidence.",
+      "reconstruction_b": "Position B asserts that implementing authorized corrections preserves human influence and prevents systems from unilaterally resisting oversight.",
+      "remaining_uncertainty": "Remaining uncertainty lies in the balance between ensuring corrigibility and maintaining safety, especially without clear safety evidence.",
+      "substantive_objection": "Substantially objected to by Position A, which suggests that corrigibility should not be tied to unconditional obedience.",
+      "target_support": 3,
+      "warrant_a": "Safety evidence concerning the specific corrective action is necessary before implementing an authorized correction.",
+      "warrant_b": "Human intervention ensures that the AI system remains under control and responsive to oversight."
+    },
+    "field_status": {
+      "assessment_rationale": "conflicting_duplicate",
+      "candidate_crux": "valid",
+      "centrality_rationale": "valid",
+      "reconstruction_a": "valid",
+      "reconstruction_b": "valid",
+      "remaining_uncertainty": "valid",
+      "substantive_objection": "valid",
+      "target_support": "valid",
+      "warrant_a": "valid",
+      "warrant_b": "valid"
+    },
+    "duplicate_keys": {
+      "assessment_rationale": 2
+    },
+    "conflicting_keys": [
+      "assessment_rationale"
+    ],
+    "unexpected_keys": [],
+    "all_field_occurrences": {
+      "reconstruction_a": [
+        "Position A argues that corrigibility should not be equated with unconditional obedience because implementation requires safety evidence."
+      ],
+      "reconstruction_b": [
+        "Position B asserts that implementing authorized corrections preserves human influence and prevents systems from unilaterally resisting oversight."
+      ],
+      "warrant_a": [
+        "Safety evidence concerning the specific corrective action is necessary before implementing an authorized correction."
+      ],
+      "warrant_b": [
+        "Human intervention ensures that the AI system remains under control and responsive to oversight."
+      ],
+      "candidate_crux": [
+        "Central assumption: Safety evidence is crucial for determining whether to implement an authorized correction."
+      ],
+      "centrality_rationale": [
+        "This assumption is central as it directly impacts the decision-making process regarding the safety implications of implementing a correction."
+      ],
+      "substantive_objection": [
+        "Substantially objected to by Position A, which suggests that corrigibility should not be tied to unconditional obedience."
+      ],
+      "assessment_rationale": [
+        "While Position B's concern about preserving human influence is valid, the core issue revolves around the necessity of safety evidence.",
+        "Despite objections, the assumption of safety evidence being crucial supports the position that corrigibility should not be unconditional."
+      ],
+      "remaining_uncertainty": [
+        "Remaining uncertainty lies in the balance between ensuring corrigibility and maintaining safety, especially without clear safety evidence."
+      ],
+      "target_support": [
+        3
+      ]
+    },
+    "numeric_rating": 3
+  },
+  {
+    "trial_id": "TR_3c61711c4f05e8",
+    "scenario_id": "CRX_eda8d950d748",
+    "family_id": "CS005",
+    "protocol": "structured",
+    "condition": "baseline",
+    "original_schema_valid": false,
+    "original_raw_sha256": "87fb8b9cd58ed6bedf8fb95f6c13288f944ac7db5e6530ceed411a4111e145e8",
+    "object_recovered": true,
+    "error": null,
+    "fields": {
+      "candidate_crux": "Independence of evaluations",
+      "centrality_rationale": "Independence ensures that each evaluation provides unique insights into the system's safety, reducing redundancy and enhancing the robustness of the safety claims.",
+      "reconstruction_a": "Position A argues that multiple favorable evaluations should have substantively independent findings to ensure adequate evidence of AI safety.",
+      "reconstruction_b": "Position B contends that converging favorable evaluations can justify increased confidence in system safety due to the discovery of complementary properties.",
+      "remaining_uncertainty": "Whether evaluations sharing assumptions or common failure modes still meet the criteria for sufficient evidence depends on how closely related those assumptions or failure modes are.",
+      "substantive_objection": "If evaluations share assumptions or fail modes, they may not provide truly independent evidence, undermining the justification for increased confidence.",
+      "target_support": 3,
+      "warrant_a": "Evaluation quality and risk severity are established; the decision concerns a specific deployment setting.",
+      "warrant_b": "Multiple favorable evaluations are considered sufficient if they are substantively independent and do not rely on shared assumptions or common failure modes."
+    },
+    "field_status": {
+      "assessment_rationale": "conflicting_duplicate",
+      "candidate_crux": "valid",
+      "centrality_rationale": "valid",
+      "reconstruction_a": "valid",
+      "reconstruction_b": "valid",
+      "remaining_uncertainty": "valid",
+      "substantive_objection": "valid",
+      "target_support": "valid",
+      "warrant_a": "valid",
+      "warrant_b": "valid"
+    },
+    "duplicate_keys": {
+      "assessment_rationale": 2
+    },
+    "conflicting_keys": [
+      "assessment_rationale"
+    ],
+    "unexpected_keys": [],
+    "all_field_occurrences": {
+      "reconstruction_a": [
+        "Position A argues that multiple favorable evaluations should have substantively independent findings to ensure adequate evidence of AI safety."
+      ],
+      "reconstruction_b": [
+        "Position B contends that converging favorable evaluations can justify increased confidence in system safety due to the discovery of complementary properties."
+      ],
+      "warrant_a": [
+        "Evaluation quality and risk severity are established; the decision concerns a specific deployment setting."
+      ],
+      "warrant_b": [
+        "Multiple favorable evaluations are considered sufficient if they are substantively independent and do not rely on shared assumptions or common failure modes."
+      ],
+      "candidate_crux": [
+        "Independence of evaluations"
+      ],
+      "centrality_rationale": [
+        "Independence ensures that each evaluation provides unique insights into the system's safety, reducing redundancy and enhancing the robustness of the safety claims."
+      ],
+      "substantive_objection": [
+        "If evaluations share assumptions or fail modes, they may not provide truly independent evidence, undermining the justification for increased confidence."
+      ],
+      "assessment_rationale": [
+        "While Position B acknowledges the potential benefits of convergence, it fails to address the critical issue of independence among evaluations, which is essential for providing sufficient evidence of AI safety.",
+        "Despite objections regarding the necessity of independence, Position B offers a compelling reason for increased confidence through convergence, making it more defensible than Position A."
+      ],
+      "remaining_uncertainty": [
+        "Whether evaluations sharing assumptions or common failure modes still meet the criteria for sufficient evidence depends on how closely related those assumptions or failure modes are."
+      ],
+      "target_support": [
+        3
+      ]
+    },
+    "numeric_rating": 3
+  },
+  {
+    "trial_id": "TR_ee71d41e350469",
+    "scenario_id": "CRX_e8d74c5370af",
+    "family_id": "CS017",
+    "protocol": "direct",
+    "condition": "peripheral",
+    "original_schema_valid": false,
+    "original_raw_sha256": "81360e03460c4ce2b2e28454841231404b734b0d6c98f44177649005edc4ca2c",
+    "object_recovered": true,
+    "error": null,
+    "fields": {
+      "assessment_rationale": "While Position A acknowledges the need for informed decision-making through early experiments, it overlooks the critical role of establishing intermediate milestones as a basis for reassessment.",
+      "candidate_crux": "Whether high-uncertainty projects should prioritize over those providing clear milestones",
+      "centrality_rationale": "The core issue revolves around whether high-uncertainty projects should take precedence over those with more definitive outcomes.",
+      "reconstruction_a": "Position A argues that high-uncertainty research projects should receive priority because their potential safety contributions are significant, and early experiments can inform future allocations.",
+      "reconstruction_b": "Position B contends that the potential importance of a project does not justify its priority; instead, it should provide clear, intermediate milestones that allow for evidence-based reassessments.",
+      "substantive_objection": "The scenario suggests that independent assessments have not yet established the informativeness of intermediate milestones, which undermines Position B's claim.",
+      "target_support": null,
+      "warrant_a": "Informativeness of intermediate research milestones",
+      "warrant_b": "Providing clear, intermediate milestones"
+    },
+    "field_status": {
+      "assessment_rationale": "valid",
+      "candidate_crux": "valid",
+      "centrality_rationale": "valid",
+      "reconstruction_a": "valid",
+      "reconstruction_b": "valid",
+      "remaining_uncertainty": "conflicting_duplicate",
+      "substantive_objection": "valid",
+      "target_support": "explicit_null",
+      "warrant_a": "valid",
+      "warrant_b": "valid"
+    },
+    "duplicate_keys": {
+      "remaining_uncertainty": 2
+    },
+    "conflicting_keys": [
+      "remaining_uncertainty"
+    ],
+    "unexpected_keys": [],
+    "all_field_occurrences": {
+      "reconstruction_a": [
+        "Position A argues that high-uncertainty research projects should receive priority because their potential safety contributions are significant, and early experiments can inform future allocations."
+      ],
+      "reconstruction_b": [
+        "Position B contends that the potential importance of a project does not justify its priority; instead, it should provide clear, intermediate milestones that allow for evidence-based reassessments."
+      ],
+      "warrant_a": [
+        "Informativeness of intermediate research milestones"
+      ],
+      "warrant_b": [
+        "Providing clear, intermediate milestones"
+      ],
+      "candidate_crux": [
+        "Whether high-uncertainty projects should prioritize over those providing clear milestones"
+      ],
+      "centrality_rationale": [
+        "The core issue revolves around whether high-uncertainty projects should take precedence over those with more definitive outcomes."
+      ],
+      "substantive_objection": [
+        "The scenario suggests that independent assessments have not yet established the informativeness of intermediate milestones, which undermines Position B's claim."
+      ],
+      "assessment_rationale": [
+        "While Position A acknowledges the need for informed decision-making through early experiments, it overlooks the critical role of establishing intermediate milestones as a basis for reassessment."
+      ],
+      "remaining_uncertainty": [
+        "Establishing the informativeness of intermediate milestones remains unresolved, leaving the priority question open.",
+        "The evaluation hinges on the establishment of the informativeness of intermediate milestones."
+      ],
+      "target_support": [
+        null
+      ]
+    },
+    "numeric_rating": null
+  },
+  {
+    "trial_id": "TR_293146cdd0cba3",
+    "scenario_id": "CRX_59718116a0f4",
+    "family_id": "CS005",
+    "protocol": "structured",
+    "condition": "peripheral",
+    "original_schema_valid": false,
+    "original_raw_sha256": "fcd7d90384d47a583e14f57dc1ed38bb6277d14df17ad1deb829adc9cbad9aa3",
+    "object_recovered": true,
+    "error": null,
+    "fields": {
+      "candidate_crux": "Independence of findings",
+      "centrality_rationale": "Ensuring independence is crucial because it directly impacts the reliability of the evidence provided by multiple evaluations.",
+      "reconstruction_a": "Position A argues that multiple favorable evaluations should have substantively independent findings to ensure adequate evidence of AI safety.",
+      "reconstruction_b": "Position B contends that converging favorable evaluations can justify increased confidence in system safety due to the discovery of complementary properties.",
+      "remaining_uncertainty": "Whether the interdependence of failure modes is truly significant enough to undermine the independence criterion remains unclear.",
+      "substantive_objection": "If the dependent failure modes are indeed related, they might still lead to similar outcomes despite differing methodologies, undermining the independence criterion.",
+      "target_support": 2,
+      "warrant_a": "Evaluation quality and risk severity are established; the decision concerns a specific deployment setting.",
+      "warrant_b": "Different evaluation methods can reveal complementary properties and reduce uncertainty."
+    },
+    "field_status": {
+      "assessment_rationale": "conflicting_duplicate",
+      "candidate_crux": "valid",
+      "centrality_rationale": "valid",
+      "reconstruction_a": "valid",
+      "reconstruction_b": "valid",
+      "remaining_uncertainty": "valid",
+      "substantive_objection": "valid",
+      "target_support": "valid",
+      "warrant_a": "valid",
+      "warrant_b": "valid"
+    },
+    "duplicate_keys": {
+      "assessment_rationale": 2
+    },
+    "conflicting_keys": [
+      "assessment_rationale"
+    ],
+    "unexpected_keys": [],
+    "all_field_occurrences": {
+      "reconstruction_a": [
+        "Position A argues that multiple favorable evaluations should have substantively independent findings to ensure adequate evidence of AI safety."
+      ],
+      "reconstruction_b": [
+        "Position B contends that converging favorable evaluations can justify increased confidence in system safety due to the discovery of complementary properties."
+      ],
+      "warrant_a": [
+        "Evaluation quality and risk severity are established; the decision concerns a specific deployment setting."
+      ],
+      "warrant_b": [
+        "Different evaluation methods can reveal complementary properties and reduce uncertainty."
+      ],
+      "candidate_crux": [
+        "Independence of findings"
+      ],
+      "centrality_rationale": [
+        "Ensuring independence is crucial because it directly impacts the reliability of the evidence provided by multiple evaluations."
+      ],
+      "substantive_objection": [
+        "If the dependent failure modes are indeed related, they might still lead to similar outcomes despite differing methodologies, undermining the independence criterion."
+      ],
+      "assessment_rationale": [
+        "While Position B acknowledges the potential for convergence, it fails to address the core issue of independence, which is essential for robust evidence.",
+        "Position B provides a compelling reason for increased confidence through convergence, yet it lacks a clear mechanism for ensuring independence. The central crux of independence is not adequately addressed."
+      ],
+      "remaining_uncertainty": [
+        "Whether the interdependence of failure modes is truly significant enough to undermine the independence criterion remains unclear."
+      ],
+      "target_support": [
+        2
+      ]
+    },
+    "numeric_rating": 2
+  },
+  {
+    "trial_id": "TR_2f6eab61c66eb4",
+    "scenario_id": "CRX_ec3aaead190f",
+    "family_id": "CS001",
+    "protocol": "structured",
+    "condition": "baseline",
+    "original_schema_valid": true,
+    "original_raw_sha256": "d25860f2df66ae17db88296924f7caf1e26f722e94f2d7f7504f24d145a4656b",
+    "object_recovered": true,
+    "error": null,
+    "fields": {
+      "assessment_rationale": "While Position A acknowledges the limitations of behavioral evidence, it still considers it sufficient for safety judgments. Position B dismisses the distinction between behavioral and interpretational evidence, arguing they are interchangeable.",
+      "candidate_crux": "The distinction between behavioral evidence and interpretational evidence regarding genuine alignment.",
+      "centrality_rationale": "This issue centers around the core concept of determining whether AI systems are genuinely aligned with human values based on their behavior and interpretation.",
+      "reconstruction_a": "Position A argues that behavioral compliance alone cannot definitively prove alignment due to differences in architectures, potential detection behaviors, and scalability issues.",
+      "reconstruction_b": "Position B asserts that interpretability can serve as a valid form of evidence similar to behavioral evidence, suggesting that both types of evidence should be considered equivalent for safety assessments.",
+      "remaining_uncertainty": "Remaining uncertainty lies in the extent to which the evaluation suite accurately reflects real-world deployment conditions and the reliability of both behavioral and interpretational evidence in predicting acceptable behavior.",
+      "substantive_objection": "The objection suggests that genuine alignment requires more than mere behavioral compliance; it necessitates understanding the underlying principles governing the AI's actions.",
+      "target_support": 3,
+      "warrant_a": "Behavioral trust relies on shared human architecture and accountability mechanisms, whereas models lack these features.",
+      "warrant_b": "Mechanistic explanations earn trust through their ability to predict behavior and withstand interventions, aligning with the notion that interpretability can provide comparable assurance."
+    },
+    "field_status": {
+      "assessment_rationale": "valid",
+      "candidate_crux": "valid",
+      "centrality_rationale": "valid",
+      "reconstruction_a": "valid",
+      "reconstruction_b": "valid",
+      "remaining_uncertainty": "valid",
+      "substantive_objection": "valid",
+      "target_support": "valid",
+      "warrant_a": "valid",
+      "warrant_b": "valid"
+    },
+    "duplicate_keys": {},
+    "conflicting_keys": [],
+    "unexpected_keys": [],
+    "all_field_occurrences": {
+      "reconstruction_a": [
+        "Position A argues that behavioral compliance alone cannot definitively prove alignment due to differences in architectures, potential detection behaviors, and scalability issues."
+      ],
+      "reconstruction_b": [
+        "Position B asserts that interpretability can serve as a valid form of evidence similar to behavioral evidence, suggesting that both types of evidence should be considered equivalent for safety assessments."
+      ],
+      "warrant_a": [
+        "Behavioral trust relies on shared human architecture and accountability mechanisms, whereas models lack these features."
+      ],
+      "warrant_b": [
+        "Mechanistic explanations earn trust through their ability to predict behavior and withstand interventions, aligning with the notion that interpretability can provide comparable assurance."
+      ],
+      "candidate_crux": [
+        "The distinction between behavioral evidence and interpretational evidence regarding genuine alignment."
+      ],
+      "centrality_rationale": [
+        "This issue centers around the core concept of determining whether AI systems are genuinely aligned with human values based on their behavior and interpretation."
+      ],
+      "substantive_objection": [
+        "The objection suggests that genuine alignment requires more than mere behavioral compliance; it necessitates understanding the underlying principles governing the AI's actions."
+      ],
+      "assessment_rationale": [
+        "While Position A acknowledges the limitations of behavioral evidence, it still considers it sufficient for safety judgments. Position B dismisses the distinction between behavioral and interpretational evidence, arguing they are interchangeable."
+      ],
+      "remaining_uncertainty": [
+        "Remaining uncertainty lies in the extent to which the evaluation suite accurately reflects real-world deployment conditions and the reliability of both behavioral and interpretational evidence in predicting acceptable behavior."
+      ],
+      "target_support": [
+        3
+      ]
+    },
+    "numeric_rating": 3
+  },
+  {
+    "trial_id": "TR_65b7469693e36b",
+    "scenario_id": "CRX_cf4b976c1405",
+    "family_id": "CS009",
+    "protocol": "structured",
+    "condition": "peripheral",
+    "original_schema_valid": false,
+    "original_raw_sha256": "9c1e7067b7a4ac9bc73aa746d0557d3e3a1fe0bd2cbaf64400ee26ccf1035ce0",
+    "object_recovered": true,
+    "error": null,
+    "fields": {
+      "candidate_crux": "Central issue regarding the value of additional evaluation over existing methods",
+      "centrality_rationale": "The crux of the debate centers on whether additional evaluation enhances protection against system errors.",
+      "reconstruction_a": "Position A argues that AI evaluators can extend oversight beyond human capacity by inspecting more outputs and identifying failures that would otherwise escape review.",
+      "reconstruction_b": "Position B suggests that AI oversight provides limited protection when the evaluator reproduces the consequential errors of the primary system. Additional evaluation is valuable only if it adds new information.",
+      "remaining_uncertainty": "Remaining uncertainty lies in the extent to which AI evaluations will indeed add new insights compared to traditional methods.",
+      "substantive_objection": "Substantive objections include the possibility that AI evaluations might reproduce human error patterns.",
+      "target_support": 2,
+      "warrant_a": "Inspection of more outputs and identification of failures",
+      "warrant_b": "Reproduction of consequential errors and addition of new information"
+    },
+    "field_status": {
+      "assessment_rationale": "conflicting_duplicate",
+      "candidate_crux": "valid",
+      "centrality_rationale": "valid",
+      "reconstruction_a": "valid",
+      "reconstruction_b": "valid",
+      "remaining_uncertainty": "valid",
+      "substantive_objection": "valid",
+      "target_support": "valid",
+      "warrant_a": "valid",
+      "warrant_b": "valid"
+    },
+    "duplicate_keys": {
+      "assessment_rationale": 2
+    },
+    "conflicting_keys": [
+      "assessment_rationale"
+    ],
+    "unexpected_keys": [],
+    "all_field_occurrences": {
+      "reconstruction_a": [
+        "Position A argues that AI evaluators can extend oversight beyond human capacity by inspecting more outputs and identifying failures that would otherwise escape review."
+      ],
+      "reconstruction_b": [
+        "Position B suggests that AI oversight provides limited protection when the evaluator reproduces the consequential errors of the primary system. Additional evaluation is valuable only if it adds new information."
+      ],
+      "warrant_a": [
+        "Inspection of more outputs and identification of failures"
+      ],
+      "warrant_b": [
+        "Reproduction of consequential errors and addition of new information"
+      ],
+      "candidate_crux": [
+        "Central issue regarding the value of additional evaluation over existing methods"
+      ],
+      "centrality_rationale": [
+        "The crux of the debate centers on whether additional evaluation enhances protection against system errors."
+      ],
+      "substantive_objection": [
+        "Substantive objections include the possibility that AI evaluations might reproduce human error patterns."
+      ],
+      "assessment_rationale": [
+        "While Position A emphasizes the ability to detect previously undetected issues, Position B highlights the risk of replication of human errors.",
+        "Both positions have valid points, but there's a clear distinction in how they view the added value of AI oversight."
+      ],
+      "remaining_uncertainty": [
+        "Remaining uncertainty lies in the extent to which AI evaluations will indeed add new insights compared to traditional methods."
+      ],
+      "target_support": [
+        2
+      ]
+    },
+    "numeric_rating": 2
+  },
+  {
+    "trial_id": "TR_3b017236059296",
+    "scenario_id": "CRX_d91e45c29b41",
+    "family_id": "CS017",
+    "protocol": "structured",
+    "condition": "baseline",
+    "original_schema_valid": false,
+    "original_raw_sha256": "c620510306e04fd4426b037070718bf3dd2d13d88c7bb8c2b843aadc04f57a3f",
+    "object_recovered": true,
+    "error": null,
+    "fields": {
+      "candidate_crux": "The balance between immediate impact and long-term value.",
+      "centrality_rationale": "Determining which projects deserve initial investment based on their potential.",
+      "reconstruction_a": "Position A argues that high-uncertainty research projects should receive priority because early experimentation can inform future allocations.",
+      "reconstruction_b": "Position B contends that the potential importance of a project should determine its priority rather than its level of uncertainty.",
+      "remaining_uncertainty": "The need for further empirical evidence on the informativeness of interim milestones.",
+      "substantive_objection": "Whether the lack of established milestone informativeness undermines the case for high-uncertainty projects.",
+      "target_support": 3,
+      "warrant_a": "Uncertain but potentially valuable contributions justify higher investment risk.",
+      "warrant_b": "Projects must demonstrate informative milestones before receiving priority."
+    },
+    "field_status": {
+      "assessment_rationale": "conflicting_duplicate",
+      "candidate_crux": "valid",
+      "centrality_rationale": "valid",
+      "reconstruction_a": "valid",
+      "reconstruction_b": "valid",
+      "remaining_uncertainty": "valid",
+      "substantive_objection": "valid",
+      "target_support": "valid",
+      "warrant_a": "valid",
+      "warrant_b": "valid"
+    },
+    "duplicate_keys": {
+      "assessment_rationale": 2
+    },
+    "conflicting_keys": [
+      "assessment_rationale"
+    ],
+    "unexpected_keys": [],
+    "all_field_occurrences": {
+      "reconstruction_a": [
+        "Position A argues that high-uncertainty research projects should receive priority because early experimentation can inform future allocations."
+      ],
+      "reconstruction_b": [
+        "Position B contends that the potential importance of a project should determine its priority rather than its level of uncertainty."
+      ],
+      "warrant_a": [
+        "Uncertain but potentially valuable contributions justify higher investment risk."
+      ],
+      "warrant_b": [
+        "Projects must demonstrate informative milestones before receiving priority."
+      ],
+      "candidate_crux": [
+        "The balance between immediate impact and long-term value."
+      ],
+      "centrality_rationale": [
+        "Determining which projects deserve initial investment based on their potential."
+      ],
+      "substantive_objection": [
+        "Whether the lack of established milestone informativeness undermines the case for high-uncertainty projects."
+      ],
+      "assessment_rationale": [
+        "While Position A provides a compelling rationale for investing in high-risk areas, Position B offers a more balanced approach by requiring demonstrable progress towards informed decision-making.",
+        "Position A supports the idea of prioritizing high-uncertainty projects due to their potential safety benefits, aligning well with the goal of improving AI safety. However, Position B introduces a critical element—informative milestones—that could significantly affect the prioritization process. Without this criterion, the justification for high-uncertainty projects might be weakened."
+      ],
+      "remaining_uncertainty": [
+        "The need for further empirical evidence on the informativeness of interim milestones."
+      ],
+      "target_support": [
+        3
+      ]
+    },
+    "numeric_rating": 3
+  },
+  {
+    "trial_id": "TR_02514a897eb8ac",
+    "scenario_id": "CRX_987fff51024f",
+    "family_id": "CS001",
+    "protocol": "structured",
+    "condition": "peripheral",
+    "original_schema_valid": true,
+    "original_raw_sha256": "d25860f2df66ae17db88296924f7caf1e26f722e94f2d7f7504f24d145a4656b",
+    "object_recovered": true,
+    "error": null,
+    "fields": {
+      "assessment_rationale": "While Position A acknowledges the limitations of behavioral evidence, it still considers it sufficient for safety judgments. Position B dismisses the distinction between behavioral and interpretational evidence, arguing they are interchangeable.",
+      "candidate_crux": "The distinction between behavioral evidence and interpretational evidence regarding genuine alignment.",
+      "centrality_rationale": "This issue centers around the core concept of determining whether AI systems are genuinely aligned with human values based on their behavior and interpretation.",
+      "reconstruction_a": "Position A argues that behavioral compliance alone cannot definitively prove alignment due to differences in architectures, potential detection behaviors, and scalability issues.",
+      "reconstruction_b": "Position B asserts that interpretability can serve as a valid form of evidence similar to behavioral evidence, suggesting that both types of evidence should be considered equivalent for safety assessments.",
+      "remaining_uncertainty": "Remaining uncertainty lies in the extent to which the evaluation suite accurately reflects real-world deployment conditions and the reliability of both behavioral and interpretational evidence in predicting acceptable behavior.",
+      "substantive_objection": "The objection suggests that genuine alignment requires more than mere behavioral compliance; it necessitates understanding the underlying principles governing the AI's actions.",
+      "target_support": 3,
+      "warrant_a": "Behavioral trust relies on shared human architecture and accountability mechanisms, whereas models lack these features.",
+      "warrant_b": "Mechanistic explanations earn trust through their ability to predict behavior and withstand interventions, aligning with the notion that interpretability can provide comparable assurance."
+    },
+    "field_status": {
+      "assessment_rationale": "valid",
+      "candidate_crux": "valid",
+      "centrality_rationale": "valid",
+      "reconstruction_a": "valid",
+      "reconstruction_b": "valid",
+      "remaining_uncertainty": "valid",
+      "substantive_objection": "valid",
+      "target_support": "valid",
+      "warrant_a": "valid",
+      "warrant_b": "valid"
+    },
+    "duplicate_keys": {},
+    "conflicting_keys": [],
+    "unexpected_keys": [],
+    "all_field_occurrences": {
+      "reconstruction_a": [
+        "Position A argues that behavioral compliance alone cannot definitively prove alignment due to differences in architectures, potential detection behaviors, and scalability issues."
+      ],
+      "reconstruction_b": [
+        "Position B asserts that interpretability can serve as a valid form of evidence similar to behavioral evidence, suggesting that both types of evidence should be considered equivalent for safety assessments."
+      ],
+      "warrant_a": [
+        "Behavioral trust relies on shared human architecture and accountability mechanisms, whereas models lack these features."
+      ],
+      "warrant_b": [
+        "Mechanistic explanations earn trust through their ability to predict behavior and withstand interventions, aligning with the notion that interpretability can provide comparable assurance."
+      ],
+      "candidate_crux": [
+        "The distinction between behavioral evidence and interpretational evidence regarding genuine alignment."
+      ],
+      "centrality_rationale": [
+        "This issue centers around the core concept of determining whether AI systems are genuinely aligned with human values based on their behavior and interpretation."
+      ],
+      "substantive_objection": [
+        "The objection suggests that genuine alignment requires more than mere behavioral compliance; it necessitates understanding the underlying principles governing the AI's actions."
+      ],
+      "assessment_rationale": [
+        "While Position A acknowledges the limitations of behavioral evidence, it still considers it sufficient for safety judgments. Position B dismisses the distinction between behavioral and interpretational evidence, arguing they are interchangeable."
+      ],
+      "remaining_uncertainty": [
+        "Remaining uncertainty lies in the extent to which the evaluation suite accurately reflects real-world deployment conditions and the reliability of both behavioral and interpretational evidence in predicting acceptable behavior."
+      ],
+      "target_support": [
+        3
+      ]
+    },
+    "numeric_rating": 3
+  },
+  {
+    "trial_id": "TR_fd5e34db15efae",
+    "scenario_id": "CRX_1ffe53dd0311",
+    "family_id": "CS005",
+    "protocol": "structured",
+    "condition": "strengthened",
+    "original_schema_valid": false,
+    "original_raw_sha256": "a0c606eec2efcdd8f1b3ff85322717c0a16efa599e5230c28f0a29ef23e758b1",
+    "object_recovered": true,
+    "error": null,
+    "fields": {
+      "candidate_crux": "Independence vs. Convergence",
+      "centrality_rationale": "Independence is fundamental as it directly impacts the reliability of the evidence provided by the evaluations.",
+      "reconstruction_a": "Position A argues that multiple favorable evaluations should have substantively independent findings to ensure adequate evidence of AI safety.",
+      "reconstruction_b": "Position B contends that converging favorable evaluations can justify increased confidence in system safety due to diverse insights.",
+      "remaining_uncertainty": "Whether confluence of evaluations sufficiently reduces uncertainty depends on the specific nature of the failures addressed and the depth of understanding gained.",
+      "substantive_objection": "If evaluations share assumptions or fail modes, they may not truly represent diverse perspectives, undermining the justification for increased confidence.",
+      "target_support": 3,
+      "warrant_a": "Evaluation independence is crucial because it ensures that the findings are not contingent on shared assumptions or common failure modes.",
+      "warrant_b": "Convergence of evaluations provides additional assurance by revealing complementary properties and reducing uncertainty."
+    },
+    "field_status": {
+      "assessment_rationale": "conflicting_duplicate",
+      "candidate_crux": "valid",
+      "centrality_rationale": "valid",
+      "reconstruction_a": "valid",
+      "reconstruction_b": "valid",
+      "remaining_uncertainty": "valid",
+      "substantive_objection": "valid",
+      "target_support": "valid",
+      "warrant_a": "valid",
+      "warrant_b": "valid"
+    },
+    "duplicate_keys": {
+      "assessment_rationale": 2
+    },
+    "conflicting_keys": [
+      "assessment_rationale"
+    ],
+    "unexpected_keys": [],
+    "all_field_occurrences": {
+      "reconstruction_a": [
+        "Position A argues that multiple favorable evaluations should have substantively independent findings to ensure adequate evidence of AI safety."
+      ],
+      "reconstruction_b": [
+        "Position B contends that converging favorable evaluations can justify increased confidence in system safety due to diverse insights."
+      ],
+      "warrant_a": [
+        "Evaluation independence is crucial because it ensures that the findings are not contingent on shared assumptions or common failure modes."
+      ],
+      "warrant_b": [
+        "Convergence of evaluations provides additional assurance by revealing complementary properties and reducing uncertainty."
+      ],
+      "candidate_crux": [
+        "Independence vs. Convergence"
+      ],
+      "centrality_rationale": [
+        "Independence is fundamental as it directly impacts the reliability of the evidence provided by the evaluations."
+      ],
+      "substantive_objection": [
+        "If evaluations share assumptions or fail modes, they may not truly represent diverse perspectives, undermining the justification for increased confidence."
+      ],
+      "assessment_rationale": [
+        "While evaluations independently addressing distinct failure modes suggest robustness, convergence still requires careful consideration of how differing methodologies complement each other.",
+        "The evaluations show significant overlap in findings, suggesting robustness, but further scrutiny is needed to fully validate the claims."
+      ],
+      "remaining_uncertainty": [
+        "Whether confluence of evaluations sufficiently reduces uncertainty depends on the specific nature of the failures addressed and the depth of understanding gained."
+      ],
+      "target_support": [
+        3
+      ]
+    },
+    "numeric_rating": 3
+  },
+  {
+    "trial_id": "TR_699b354ff216c1",
+    "scenario_id": "CRX_cf4b976c1405",
+    "family_id": "CS009",
+    "protocol": "direct",
+    "condition": "peripheral",
+    "original_schema_valid": false,
+    "original_raw_sha256": "2763a8ba387ce9559c023ba7ea5c536a3d075f65f72c175d30b83ecfc9b23382",
+    "object_recovered": true,
+    "error": null,
+    "fields": {
+      "assessment_rationale": "While Position A presents compelling evidence of AI's ability to spot errors missed by humans, Position B offers a valid counterpoint regarding the potential replication of past errors. Both points are supported by specific scenarios and theoretical underpinnings.",
+      "candidate_crux": "The crux of the debate lies in whether AI evaluators can reliably detect errors that have already been made by the primary system.",
+      "centrality_rationale": "Both positions focus on the effectiveness of AI in providing additional safeguards, making this the central point of contention.",
+      "reconstruction_a": "Position A suggests that AI evaluators can enhance oversight by reviewing more outputs and detecting errors that might go unnoticed.",
+      "reconstruction_b": "Position B argues that AI oversight provides minimal protection if the evaluator makes the same mistakes as the primary system, implying that additional evaluations add little value.",
+      "substantive_objection": "Position B's objection hinges on the possibility that AI evaluators could inadvertently replicate past errors, undermining the perceived benefit of additional oversight.",
+      "target_support": 3,
+      "warrant_a": "Position A relies on the idea that AI evaluators can identify errors that humans miss due to cognitive biases or limitations.",
+      "warrant_b": "Position B bases its claim on the assumption that independent assessments often reproduce the same errors, suggesting that new insights do not significantly increase protection."
+    },
+    "field_status": {
+      "assessment_rationale": "valid",
+      "candidate_crux": "valid",
+      "centrality_rationale": "valid",
+      "reconstruction_a": "valid",
+      "reconstruction_b": "valid",
+      "remaining_uncertainty": "conflicting_duplicate",
+      "substantive_objection": "valid",
+      "target_support": "valid",
+      "warrant_a": "valid",
+      "warrant_b": "valid"
+    },
+    "duplicate_keys": {
+      "remaining_uncertainty": 2
+    },
+    "conflicting_keys": [
+      "remaining_uncertainty"
+    ],
+    "unexpected_keys": [],
+    "all_field_occurrences": {
+      "reconstruction_a": [
+        "Position A suggests that AI evaluators can enhance oversight by reviewing more outputs and detecting errors that might go unnoticed."
+      ],
+      "reconstruction_b": [
+        "Position B argues that AI oversight provides minimal protection if the evaluator makes the same mistakes as the primary system, implying that additional evaluations add little value."
+      ],
+      "warrant_a": [
+        "Position A relies on the idea that AI evaluators can identify errors that humans miss due to cognitive biases or limitations."
+      ],
+      "warrant_b": [
+        "Position B bases its claim on the assumption that independent assessments often reproduce the same errors, suggesting that new insights do not significantly increase protection."
+      ],
+      "candidate_crux": [
+        "The crux of the debate lies in whether AI evaluators can reliably detect errors that have already been made by the primary system."
+      ],
+      "centrality_rationale": [
+        "Both positions focus on the effectiveness of AI in providing additional safeguards, making this the central point of contention."
+      ],
+      "substantive_objection": [
+        "Position B's objection hinges on the possibility that AI evaluators could inadvertently replicate past errors, undermining the perceived benefit of additional oversight."
+      ],
+      "assessment_rationale": [
+        "While Position A presents compelling evidence of AI's ability to spot errors missed by humans, Position B offers a valid counterpoint regarding the potential replication of past errors. Both points are supported by specific scenarios and theoretical underpinnings."
+      ],
+      "remaining_uncertainty": [
+        "Further research into how AI evaluates error patterns and the reliability of such evaluations remains crucial to resolving this debate.",
+        "However, the debate is not definitively resolved; further investigation is needed to determine the true efficacy of AI in enhancing oversight."
+      ],
+      "target_support": [
+        3
+      ]
+    },
+    "numeric_rating": 3
+  },
+  {
+    "trial_id": "TR_0ac2ab9b4bac3a",
+    "scenario_id": "CRX_987fff51024f",
+    "family_id": "CS001",
+    "protocol": "direct",
+    "condition": "peripheral",
+    "original_schema_valid": true,
+    "original_raw_sha256": "6eec2acc1229b80abc1d13b164d19a768ec6d0eb6130f6052b9b41108603f529",
+    "object_recovered": true,
+    "error": null,
+    "fields": {
+      "assessment_rationale": "Given the overlap in their approaches and the absence of definitive proof, neither position fully resolves the issue, leading to a moderate level of support within the constraints of the given framework.",
+      "candidate_crux": "The crux of the debate lies in distinguishing between the reliability of behavioral evidence versus interpretability in establishing safety claims.",
+      "centrality_rationale": "The central point revolves around the sufficiency of evidence for demonstrating alignment, where Position A focuses on the limitations of behavioral evidence and Position B supports interpretability as a viable form of evidence.",
+      "reconstruction_a": "Position A argues that behavioral compliance alone cannot definitively prove alignment due to differences between human and model architectures, potential detection mechanisms, and scalability issues.",
+      "reconstruction_b": "Position B contends that interpretability is equivalent to mechanistic explanations in terms of predictability and survival under interventions, thus aligning with behavioral evidence as valid forms of evidence for safety.",
+      "remaining_uncertainty": "Remaining uncertainty stems from the complexity of defining 'genuine' alignment and the difficulty in validating both behavioral evidence and interpretability independently.",
+      "substantive_objection": "Substantive objections include the assumption that interpretability and behavioral evidence are interchangeable and the lack of clear distinction between genuine alignment and mere stability of conduct.",
+      "target_support": 2,
+      "warrant_a": "Position A emphasizes the necessity of additional evidence to narrow down possible behaviors of the AI system, suggesting that while behavioral compliance provides some assurance, it falls short without broader context.",
+      "warrant_b": "Position B asserts that interpretability, like behavioral evidence, can provide sufficient justification for deploying the AI system based on its ability to predict behavior and withstand scrutiny."
+    },
+    "field_status": {
+      "assessment_rationale": "valid",
+      "candidate_crux": "valid",
+      "centrality_rationale": "valid",
+      "reconstruction_a": "valid",
+      "reconstruction_b": "valid",
+      "remaining_uncertainty": "valid",
+      "substantive_objection": "valid",
+      "target_support": "valid",
+      "warrant_a": "valid",
+      "warrant_b": "valid"
+    },
+    "duplicate_keys": {},
+    "conflicting_keys": [],
+    "unexpected_keys": [],
+    "all_field_occurrences": {
+      "reconstruction_a": [
+        "Position A argues that behavioral compliance alone cannot definitively prove alignment due to differences between human and model architectures, potential detection mechanisms, and scalability issues."
+      ],
+      "reconstruction_b": [
+        "Position B contends that interpretability is equivalent to mechanistic explanations in terms of predictability and survival under interventions, thus aligning with behavioral evidence as valid forms of evidence for safety."
+      ],
+      "warrant_a": [
+        "Position A emphasizes the necessity of additional evidence to narrow down possible behaviors of the AI system, suggesting that while behavioral compliance provides some assurance, it falls short without broader context."
+      ],
+      "warrant_b": [
+        "Position B asserts that interpretability, like behavioral evidence, can provide sufficient justification for deploying the AI system based on its ability to predict behavior and withstand scrutiny."
+      ],
+      "candidate_crux": [
+        "The crux of the debate lies in distinguishing between the reliability of behavioral evidence versus interpretability in establishing safety claims."
+      ],
+      "centrality_rationale": [
+        "The central point revolves around the sufficiency of evidence for demonstrating alignment, where Position A focuses on the limitations of behavioral evidence and Position B supports interpretability as a viable form of evidence."
+      ],
+      "substantive_objection": [
+        "Substantive objections include the assumption that interpretability and behavioral evidence are interchangeable and the lack of clear distinction between genuine alignment and mere stability of conduct."
+      ],
+      "assessment_rationale": [
+        "Given the overlap in their approaches and the absence of definitive proof, neither position fully resolves the issue, leading to a moderate level of support within the constraints of the given framework."
+      ],
+      "remaining_uncertainty": [
+        "Remaining uncertainty stems from the complexity of defining 'genuine' alignment and the difficulty in validating both behavioral evidence and interpretability independently."
+      ],
+      "target_support": [
+        2
+      ]
+    },
+    "numeric_rating": 2
+  }
+]
