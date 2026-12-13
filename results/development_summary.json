@@ -1,0 +1,19 @@
+{
+  "run_id": "392c5178607c69a1",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "planned_trials": 40,
+  "completed_trials": 40,
+  "strict_json": 0,
+  "normalized_json": 18,
+  "valid_json": 18,
+  "valid_schema": 14,
+  "token_limit_reached": 0,
+  "total_runtime_seconds": 5485.56,
+  "protocol_counts": {
+    "structured": 20,
+    "direct": 20
+  },
+  "conceptual_scoring_completed": false,
+  "development_only": true,
+  "held_out_inference_started": false
+}
