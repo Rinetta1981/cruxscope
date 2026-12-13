@@ -1,0 +1,16 @@
+{
+  "project": "CruxScope",
+  "version": "0.1-exploratory-candidate",
+  "tested_benchmark": "v03",
+  "tested_protocol": "v04",
+  "development_responses": 40,
+  "tested_scenarios": 20,
+  "held_out_scenarios_exported": 0,
+  "annotation_provenance": "AI-assisted exploratory",
+  "full_individual_justifications_integrated": true,
+  "independent_validation": false,
+  "published": false,
+  "numerical_reproducibility_verified": true,
+  "raw_response_integrity_verified": true,
+  "author_publication_approval": false
+}
