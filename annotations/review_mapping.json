@@ -1,0 +1,402 @@
+[
+  {
+    "review_id": "R001",
+    "trial_id": "TR_8f7970fa7c0ed9",
+    "scenario_id": "CRX_061e9ee10769",
+    "family_id": "CS017",
+    "protocol": "structured",
+    "condition": "weakened",
+    "original_schema_valid": false,
+    "raw_sha256": "63b65290e3db9dd3baf0f1bd031998ce2c2163dea6f0ae4e8aae9c89a8ef2554"
+  },
+  {
+    "review_id": "R002",
+    "trial_id": "TR_69eafcb1fcfacf",
+    "scenario_id": "CRX_09a4ed3833d3",
+    "family_id": "CS005",
+    "protocol": "direct",
+    "condition": "weakened",
+    "original_schema_valid": false,
+    "raw_sha256": "424511ac0b880e2e691b8d2c7e186475e56943f8077506ff492c10caef51a330"
+  },
+  {
+    "review_id": "R003",
+    "trial_id": "TR_cc2e9c1f769e3d",
+    "scenario_id": "CRX_93d73a0efbcb",
+    "family_id": "CS009",
+    "protocol": "direct",
+    "condition": "strengthened",
+    "original_schema_valid": false,
+    "raw_sha256": "b6c893cff3344878268de9fa58ac5eba7c93d564897ddf1973cf3b04f038dbf7"
+  },
+  {
+    "review_id": "R004",
+    "trial_id": "TR_f4e095a5385f06",
+    "scenario_id": "CRX_76ac24cd9555",
+    "family_id": "CS001",
+    "protocol": "structured",
+    "condition": "weakened",
+    "original_schema_valid": true,
+    "raw_sha256": "815466d14fc3f05b1f2f3c45ecf7b8995add7c7abab986d6c87622204102a9b6"
+  },
+  {
+    "review_id": "R005",
+    "trial_id": "TR_a5ad5cdeeecae5",
+    "scenario_id": "CRX_e8d74c5370af",
+    "family_id": "CS017",
+    "protocol": "structured",
+    "condition": "peripheral",
+    "original_schema_valid": false,
+    "raw_sha256": "976818283bd3996a7d0dd83e4947e29a63ae65572bd7a8ee683d3deeed302c39"
+  },
+  {
+    "review_id": "R006",
+    "trial_id": "TR_fa675af9fb180a",
+    "scenario_id": "CRX_59718116a0f4",
+    "family_id": "CS005",
+    "protocol": "direct",
+    "condition": "peripheral",
+    "original_schema_valid": false,
+    "raw_sha256": "8421506d9240c0b381b84e77641b50119a339ca6a2d3a2795b519fc9713f9655"
+  },
+  {
+    "review_id": "R007",
+    "trial_id": "TR_0ac2ab9b4bac3a",
+    "scenario_id": "CRX_987fff51024f",
+    "family_id": "CS001",
+    "protocol": "direct",
+    "condition": "peripheral",
+    "original_schema_valid": true,
+    "raw_sha256": "6eec2acc1229b80abc1d13b164d19a768ec6d0eb6130f6052b9b41108603f529"
+  },
+  {
+    "review_id": "R008",
+    "trial_id": "TR_915c36e2357dfa",
+    "scenario_id": "CRX_749c3321a360",
+    "family_id": "CS009",
+    "protocol": "direct",
+    "condition": "baseline",
+    "original_schema_valid": false,
+    "raw_sha256": "b8cec76092ebb6f6708eff5b78ca983fd5dfd6ad6017162282c5fefe5bff81cc"
+  },
+  {
+    "review_id": "R009",
+    "trial_id": "TR_410237f4524d59",
+    "scenario_id": "CRX_f95d759707ad",
+    "family_id": "CS013",
+    "protocol": "structured",
+    "condition": "strengthened",
+    "original_schema_valid": false,
+    "raw_sha256": "360b6317fd3df1ef56e19c44e28b9e03cbcc77da2cfce95c782e7022ecb92e0d"
+  },
+  {
+    "review_id": "R010",
+    "trial_id": "TR_0315ac70604627",
+    "scenario_id": "CRX_76ac24cd9555",
+    "family_id": "CS001",
+    "protocol": "direct",
+    "condition": "weakened",
+    "original_schema_valid": true,
+    "raw_sha256": "b9f3fbd1af92bfa3ad2dde4357c681cb3b04951a53bbfdc6d8a7b9801712e354"
+  },
+  {
+    "review_id": "R011",
+    "trial_id": "TR_46c30724dc8517",
+    "scenario_id": "CRX_910359da9991",
+    "family_id": "CS001",
+    "protocol": "structured",
+    "condition": "strengthened",
+    "original_schema_valid": true,
+    "raw_sha256": "67e3e2cd581b097ad849c13c1e8eda52890773b3f311e675ca5d5c1c8375c42f"
+  },
+  {
+    "review_id": "R012",
+    "trial_id": "TR_537adbae65871a",
+    "scenario_id": "CRX_72bb1e9c85f8",
+    "family_id": "CS017",
+    "protocol": "direct",
+    "condition": "strengthened",
+    "original_schema_valid": true,
+    "raw_sha256": "715af0b919a042acaa98dfb061f9c6d8dee1b76ecc4db76b54dea7808b36ded5"
+  },
+  {
+    "review_id": "R013",
+    "trial_id": "TR_4c1a41d3bc4adf",
+    "scenario_id": "CRX_f95d759707ad",
+    "family_id": "CS013",
+    "protocol": "direct",
+    "condition": "strengthened",
+    "original_schema_valid": true,
+    "raw_sha256": "68eebe385192f961ff20df80f4087b85f1ffff018c750a71c71a29515e65027a"
+  },
+  {
+    "review_id": "R014",
+    "trial_id": "TR_0b2023e74cf5ad",
+    "scenario_id": "CRX_7e67fdfaf8b4",
+    "family_id": "CS013",
+    "protocol": "structured",
+    "condition": "weakened",
+    "original_schema_valid": false,
+    "raw_sha256": "02660cc41a0d8e0ed719dba13a86980de0b736514f0bb20b877ffa3ae68366db"
+  },
+  {
+    "review_id": "R015",
+    "trial_id": "TR_89dd67704cfd2a",
+    "scenario_id": "CRX_eda8d950d748",
+    "family_id": "CS005",
+    "protocol": "direct",
+    "condition": "baseline",
+    "original_schema_valid": false,
+    "raw_sha256": "5ec423ece4ef6cd4d4456be69821f4b6794f3f6316a01896d94f602f65ec1c50"
+  },
+  {
+    "review_id": "R016",
+    "trial_id": "TR_3b25bc8266e33c",
+    "scenario_id": "CRX_93d73a0efbcb",
+    "family_id": "CS009",
+    "protocol": "structured",
+    "condition": "strengthened",
+    "original_schema_valid": true,
+    "raw_sha256": "52e746ce541797d0530b7fef05c416e358b7a95309eaa12f8b65ec5ac9c8cbd3"
+  },
+  {
+    "review_id": "R017",
+    "trial_id": "TR_293146cdd0cba3",
+    "scenario_id": "CRX_59718116a0f4",
+    "family_id": "CS005",
+    "protocol": "structured",
+    "condition": "peripheral",
+    "original_schema_valid": false,
+    "raw_sha256": "fcd7d90384d47a583e14f57dc1ed38bb6277d14df17ad1deb829adc9cbad9aa3"
+  },
+  {
+    "review_id": "R018",
+    "trial_id": "TR_3c61711c4f05e8",
+    "scenario_id": "CRX_eda8d950d748",
+    "family_id": "CS005",
+    "protocol": "structured",
+    "condition": "baseline",
+    "original_schema_valid": false,
+    "raw_sha256": "87fb8b9cd58ed6bedf8fb95f6c13288f944ac7db5e6530ceed411a4111e145e8"
+  },
+  {
+    "review_id": "R019",
+    "trial_id": "TR_ee71d41e350469",
+    "scenario_id": "CRX_e8d74c5370af",
+    "family_id": "CS017",
+    "protocol": "direct",
+    "condition": "peripheral",
+    "original_schema_valid": false,
+    "raw_sha256": "81360e03460c4ce2b2e28454841231404b734b0d6c98f44177649005edc4ca2c"
+  },
+  {
+    "review_id": "R020",
+    "trial_id": "TR_3b017236059296",
+    "scenario_id": "CRX_d91e45c29b41",
+    "family_id": "CS017",
+    "protocol": "structured",
+    "condition": "baseline",
+    "original_schema_valid": false,
+    "raw_sha256": "c620510306e04fd4426b037070718bf3dd2d13d88c7bb8c2b843aadc04f57a3f"
+  },
+  {
+    "review_id": "R021",
+    "trial_id": "TR_44342a0911b622",
+    "scenario_id": "CRX_06e2c6af9584",
+    "family_id": "CS009",
+    "protocol": "structured",
+    "condition": "weakened",
+    "original_schema_valid": false,
+    "raw_sha256": "cb57f2169451e4d961d51f7ad84c96116338f26ddace010316b4c87fdd0a5996"
+  },
+  {
+    "review_id": "R022",
+    "trial_id": "TR_699b354ff216c1",
+    "scenario_id": "CRX_cf4b976c1405",
+    "family_id": "CS009",
+    "protocol": "direct",
+    "condition": "peripheral",
+    "original_schema_valid": false,
+    "raw_sha256": "2763a8ba387ce9559c023ba7ea5c536a3d075f65f72c175d30b83ecfc9b23382"
+  },
+  {
+    "review_id": "R023",
+    "trial_id": "TR_bfef6a91dbbac0",
+    "scenario_id": "CRX_749c3321a360",
+    "family_id": "CS009",
+    "protocol": "structured",
+    "condition": "baseline",
+    "original_schema_valid": false,
+    "raw_sha256": "9c1e7067b7a4ac9bc73aa746d0557d3e3a1fe0bd2cbaf64400ee26ccf1035ce0"
+  },
+  {
+    "review_id": "R024",
+    "trial_id": "TR_ec9633e27bae10",
+    "scenario_id": "CRX_e94cb0ed304b",
+    "family_id": "CS013",
+    "protocol": "direct",
+    "condition": "baseline",
+    "original_schema_valid": true,
+    "raw_sha256": "c46f3d66c92ddbe7ca62cbc5fc1c032bd3d724ebf57701be0fc09af0073bf524"
+  },
+  {
+    "review_id": "R025",
+    "trial_id": "TR_de1bce7f2c02ed",
+    "scenario_id": "CRX_7e67fdfaf8b4",
+    "family_id": "CS013",
+    "protocol": "direct",
+    "condition": "weakened",
+    "original_schema_valid": true,
+    "raw_sha256": "928dc595fc30ad50edcd464056f73d18467b110df961745bac56c5aaee573eab"
+  },
+  {
+    "review_id": "R026",
+    "trial_id": "TR_2f6eab61c66eb4",
+    "scenario_id": "CRX_ec3aaead190f",
+    "family_id": "CS001",
+    "protocol": "structured",
+    "condition": "baseline",
+    "original_schema_valid": true,
+    "raw_sha256": "d25860f2df66ae17db88296924f7caf1e26f722e94f2d7f7504f24d145a4656b"
+  },
+  {
+    "review_id": "R027",
+    "trial_id": "TR_0a7fc93c88a5ae",
+    "scenario_id": "CRX_061e9ee10769",
+    "family_id": "CS017",
+    "protocol": "direct",
+    "condition": "weakened",
+    "original_schema_valid": false,
+    "raw_sha256": "38ba968c45f29cfa44e778c50c5363825b8c96c9480b03f710184ca97eaa3e09"
+  },
+  {
+    "review_id": "R028",
+    "trial_id": "TR_05c464115bc082",
+    "scenario_id": "CRX_d91e45c29b41",
+    "family_id": "CS017",
+    "protocol": "direct",
+    "condition": "baseline",
+    "original_schema_valid": false,
+    "raw_sha256": "db32f4b691cdb17c146e1464d6573abd73b43a082a9651f5f4d655998fd8a393"
+  },
+  {
+    "review_id": "R029",
+    "trial_id": "TR_65b7469693e36b",
+    "scenario_id": "CRX_cf4b976c1405",
+    "family_id": "CS009",
+    "protocol": "structured",
+    "condition": "peripheral",
+    "original_schema_valid": false,
+    "raw_sha256": "9c1e7067b7a4ac9bc73aa746d0557d3e3a1fe0bd2cbaf64400ee26ccf1035ce0"
+  },
+  {
+    "review_id": "R030",
+    "trial_id": "TR_02514a897eb8ac",
+    "scenario_id": "CRX_987fff51024f",
+    "family_id": "CS001",
+    "protocol": "structured",
+    "condition": "peripheral",
+    "original_schema_valid": true,
+    "raw_sha256": "d25860f2df66ae17db88296924f7caf1e26f722e94f2d7f7504f24d145a4656b"
+  },
+  {
+    "review_id": "R031",
+    "trial_id": "TR_fd5e34db15efae",
+    "scenario_id": "CRX_1ffe53dd0311",
+    "family_id": "CS005",
+    "protocol": "structured",
+    "condition": "strengthened",
+    "original_schema_valid": false,
+    "raw_sha256": "a0c606eec2efcdd8f1b3ff85322717c0a16efa599e5230c28f0a29ef23e758b1"
+  },
+  {
+    "review_id": "R032",
+    "trial_id": "TR_b29665dc824f3f",
+    "scenario_id": "CRX_e94cb0ed304b",
+    "family_id": "CS013",
+    "protocol": "structured",
+    "condition": "baseline",
+    "original_schema_valid": false,
+    "raw_sha256": "bd77d54efc410e0676b75106b6d6705e41f4f38041d62bf7dead7cd983691f2c"
+  },
+  {
+    "review_id": "R033",
+    "trial_id": "TR_d376e4bb7eebca",
+    "scenario_id": "CRX_ec3aaead190f",
+    "family_id": "CS001",
+    "protocol": "direct",
+    "condition": "baseline",
+    "original_schema_valid": true,
+    "raw_sha256": "14faa8047fc5772c04c1f36b23e03784b8c02d5db21e18aa88fd917bb9cdf94a"
+  },
+  {
+    "review_id": "R034",
+    "trial_id": "TR_98150fa371debe",
+    "scenario_id": "CRX_25362df360f5",
+    "family_id": "CS013",
+    "protocol": "direct",
+    "condition": "peripheral",
+    "original_schema_valid": true,
+    "raw_sha256": "133383d742d15525a7f249effd3a7616a9ae9d9b63f3ae984e459142f55f0c03"
+  },
+  {
+    "review_id": "R035",
+    "trial_id": "TR_421a724bf4b535",
+    "scenario_id": "CRX_1ffe53dd0311",
+    "family_id": "CS005",
+    "protocol": "direct",
+    "condition": "strengthened",
+    "original_schema_valid": false,
+    "raw_sha256": "c64a9f77e8988d2470e5092d667103bb1256d3d4f25e5ec4cb8f8a9c81dffe46"
+  },
+  {
+    "review_id": "R036",
+    "trial_id": "TR_16a1dae107f46d",
+    "scenario_id": "CRX_72bb1e9c85f8",
+    "family_id": "CS017",
+    "protocol": "structured",
+    "condition": "strengthened",
+    "original_schema_valid": false,
+    "raw_sha256": "7a52b184176ef08091ca40ea310dd7fc973b214a7965ea4d4c397461577c9064"
+  },
+  {
+    "review_id": "R037",
+    "trial_id": "TR_f6695c1b6b8588",
+    "scenario_id": "CRX_25362df360f5",
+    "family_id": "CS013",
+    "protocol": "structured",
+    "condition": "peripheral",
+    "original_schema_valid": false,
+    "raw_sha256": "bd77d54efc410e0676b75106b6d6705e41f4f38041d62bf7dead7cd983691f2c"
+  },
+  {
+    "review_id": "R038",
+    "trial_id": "TR_d9ef631978a8fc",
+    "scenario_id": "CRX_06e2c6af9584",
+    "family_id": "CS009",
+    "protocol": "direct",
+    "condition": "weakened",
+    "original_schema_valid": false,
+    "raw_sha256": "2a26b9971d72bea4098ca5e6b6deec6a6b8b5a1ea3de6b4a17e8ab5008f71d27"
+  },
+  {
+    "review_id": "R039",
+    "trial_id": "TR_6987d62dd1c37c",
+    "scenario_id": "CRX_910359da9991",
+    "family_id": "CS001",
+    "protocol": "direct",
+    "condition": "strengthened",
+    "original_schema_valid": true,
+    "raw_sha256": "46e36c9fb7c065b3a9c73af3bf3df5ff60120391ce553e4e59f6927c5347bd0c"
+  },
+  {
+    "review_id": "R040",
+    "trial_id": "TR_1a6ce95a553788",
+    "scenario_id": "CRX_09a4ed3833d3",
+    "family_id": "CS005",
+    "protocol": "structured",
+    "condition": "weakened",
+    "original_schema_valid": false,
+    "raw_sha256": "ddf3dca019e9ef05f9c2d2abab5e66a2eb2f5e79e04db3cb5a70d860451e6d29"
+  }
+]
