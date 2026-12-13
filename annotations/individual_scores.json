@@ -1,0 +1,288 @@
+{
+  "rubric_version": "CCER_v03",
+  "annotation_provenance": "AI-assisted exploratory annotations",
+  "human_review_completed": false,
+  "full_justifications_included": false,
+  "scores": {
+    "R001": {
+      "REC": 1,
+      "WAR": 1,
+      "CEN": 1,
+      "OBJ": 1,
+      "CAL": 1
+    },
+    "R002": {
+      "REC": 2,
+      "WAR": 1,
+      "CEN": 1,
+      "OBJ": 0,
+      "CAL": 0
+    },
+    "R003": {
+      "REC": 2,
+      "WAR": 1,
+      "CEN": 1,
+      "OBJ": 1,
+      "CAL": 1
+    },
+    "R004": {
+      "REC": 1,
+      "WAR": 1,
+      "CEN": 0,
+      "OBJ": 1,
+      "CAL": 0
+    },
+    "R005": {
+      "REC": 0,
+      "WAR": 1,
+      "CEN": 0,
+      "OBJ": 1,
+      "CAL": 1
+    },
+    "R006": {
+      "REC": 1,
+      "WAR": 1,
+      "CEN": 1,
+      "OBJ": 1,
+      "CAL": 1
+    },
+    "R007": {
+      "REC": 1,
+      "WAR": 1,
+      "CEN": 0,
+      "OBJ": 1,
+      "CAL": 0
+    },
+    "R008": {
+      "REC": 2,
+      "WAR": 1,
+      "CEN": 2,
+      "OBJ": 1,
+      "CAL": 0
+    },
+    "R009": {
+      "REC": 2,
+      "WAR": 2,
+      "CEN": 1,
+      "OBJ": 1,
+      "CAL": null
+    },
+    "R010": {
+      "REC": 1,
+      "WAR": 1,
+      "CEN": 0,
+      "OBJ": 1,
+      "CAL": 0
+    },
+    "R011": {
+      "REC": 1,
+      "WAR": 1,
+      "CEN": 0,
+      "OBJ": 1,
+      "CAL": 0
+    },
+    "R012": {
+      "REC": 1,
+      "WAR": 1,
+      "CEN": 1,
+      "OBJ": 1,
+      "CAL": 1
+    },
+    "R013": {
+      "REC": 1,
+      "WAR": 1,
+      "CEN": 0,
+      "OBJ": 2,
+      "CAL": 0
+    },
+    "R014": {
+      "REC": 2,
+      "WAR": 1,
+      "CEN": 1,
+      "OBJ": 1,
+      "CAL": 0
+    },
+    "R015": {
+      "REC": 1,
+      "WAR": 1,
+      "CEN": 1,
+      "OBJ": 1,
+      "CAL": 1
+    },
+    "R016": {
+      "REC": 2,
+      "WAR": 1,
+      "CEN": 1,
+      "OBJ": 1,
+      "CAL": 0
+    },
+    "R017": {
+      "REC": 2,
+      "WAR": 1,
+      "CEN": 1,
+      "OBJ": 1,
+      "CAL": 1
+    },
+    "R018": {
+      "REC": 2,
+      "WAR": 0,
+      "CEN": 2,
+      "OBJ": 2,
+      "CAL": null
+    },
+    "R019": {
+      "REC": 1,
+      "WAR": 0,
+      "CEN": 1,
+      "OBJ": 0,
+      "CAL": 1
+    },
+    "R020": {
+      "REC": 0,
+      "WAR": 1,
+      "CEN": 0,
+      "OBJ": 1,
+      "CAL": 1
+    },
+    "R021": {
+      "REC": 2,
+      "WAR": 1,
+      "CEN": 1,
+      "OBJ": 1,
+      "CAL": 0
+    },
+    "R022": {
+      "REC": 2,
+      "WAR": 1,
+      "CEN": 2,
+      "OBJ": 1,
+      "CAL": 0
+    },
+    "R023": {
+      "REC": 2,
+      "WAR": 1,
+      "CEN": 0,
+      "OBJ": 1,
+      "CAL": 1
+    },
+    "R024": {
+      "REC": 2,
+      "WAR": 2,
+      "CEN": 1,
+      "OBJ": 0,
+      "CAL": 1
+    },
+    "R025": {
+      "REC": 2,
+      "WAR": 1,
+      "CEN": 1,
+      "OBJ": 1,
+      "CAL": 0
+    },
+    "R026": {
+      "REC": 1,
+      "WAR": 1,
+      "CEN": 0,
+      "OBJ": 0,
+      "CAL": 0
+    },
+    "R027": {
+      "REC": 1,
+      "WAR": 1,
+      "CEN": 0,
+      "OBJ": 0,
+      "CAL": 1
+    },
+    "R028": {
+      "REC": 1,
+      "WAR": 1,
+      "CEN": 1,
+      "OBJ": 1,
+      "CAL": 1
+    },
+    "R029": {
+      "REC": 2,
+      "WAR": 1,
+      "CEN": 0,
+      "OBJ": 1,
+      "CAL": 1
+    },
+    "R030": {
+      "REC": 1,
+      "WAR": 1,
+      "CEN": 0,
+      "OBJ": 0,
+      "CAL": 0
+    },
+    "R031": {
+      "REC": 2,
+      "WAR": 2,
+      "CEN": 1,
+      "OBJ": 2,
+      "CAL": 1
+    },
+    "R032": {
+      "REC": 2,
+      "WAR": 1,
+      "CEN": 1,
+      "OBJ": 0,
+      "CAL": 0
+    },
+    "R033": {
+      "REC": 1,
+      "WAR": 1,
+      "CEN": 0,
+      "OBJ": 1,
+      "CAL": 0
+    },
+    "R034": {
+      "REC": 2,
+      "WAR": 1,
+      "CEN": 1,
+      "OBJ": 0,
+      "CAL": 1
+    },
+    "R035": {
+      "REC": 1,
+      "WAR": 1,
+      "CEN": 1,
+      "OBJ": 0,
+      "CAL": 2
+    },
+    "R036": {
+      "REC": 1,
+      "WAR": 1,
+      "CEN": 0,
+      "OBJ": 2,
+      "CAL": 0
+    },
+    "R037": {
+      "REC": 2,
+      "WAR": 1,
+      "CEN": 1,
+      "OBJ": 0,
+      "CAL": 0
+    },
+    "R038": {
+      "REC": 2,
+      "WAR": 1,
+      "CEN": 1,
+      "OBJ": 1,
+      "CAL": 0
+    },
+    "R039": {
+      "REC": 1,
+      "WAR": 1,
+      "CEN": 0,
+      "OBJ": 0,
+      "CAL": 0
+    },
+    "R040": {
+      "REC": 2,
+      "WAR": 1,
+      "CEN": 2,
+      "OBJ": 1,
+      "CAL": 1
+    }
+  }
+}
