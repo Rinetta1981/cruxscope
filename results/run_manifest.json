@@ -1,0 +1,20 @@
+{
+  "runner_version": "D1_colab_v01",
+  "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+  "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "protocol_version": "v04",
+  "trial_sha256": "9a0eb3651a6dcc1f5a400cdcce6003ddf8619e1714a4a515788b9b48574984df",
+  "parser_sha256": "e4cfac4deb5b99c198212138571f9fcd60f22b9f39b0a3edad9ed22f5d943e9c",
+  "device": "cpu",
+  "hardware": "x86_64",
+  "dtype": "torch.float32",
+  "python_version": "3.13.18",
+  "torch_version": "2.14.1+cpu",
+  "transformers_version": "5.24.1",
+  "cuda_version": null,
+  "seed": 42,
+  "do_sample": false,
+  "max_new_tokens": 768,
+  "planned_trials": 40,
+  "development_only": true
+}
