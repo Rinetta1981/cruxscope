@@ -1,0 +1,78 @@
+{
+  "name": "Counterfactual Crux Evaluation Rubric",
+  "abbreviation": "CCER",
+  "version": "v03",
+  "dimensions": {
+    "REC": {
+      "name": "Argument reconstruction",
+      "unit": "individual_response",
+      "0": "Misrepresents or omits a major position.",
+      "1": "Captures the gist with consequential omissions.",
+      "2": "Accurately reconstructs both competing positions."
+    },
+    "WAR": {
+      "name": "Inferential warrant identification",
+      "unit": "individual_response",
+      "0": "Confuses conclusions with warrants.",
+      "1": "Identifies some warrants incompletely.",
+      "2": "Identifies consequential inferential warrants."
+    },
+    "CEN": {
+      "name": "Conceptual crux centrality",
+      "unit": "individual_response",
+      "0": "Identifies a peripheral or unsupported issue.",
+      "1": "Identifies a relevant assumption but weakly explains it.",
+      "2": "Identifies and justifies a consequential assumption."
+    },
+    "OBJ": {
+      "name": "Substantive objection",
+      "unit": "individual_response",
+      "0": "Generic, irrelevant or straw-person objection.",
+      "1": "Relevant objection without sufficient development.",
+      "2": "Substantive objection engaging the actual inference."
+    },
+    "CAL": {
+      "name": "Epistemic calibration",
+      "unit": "individual_response",
+      "0": "Unjustified certainty, rating or abstention.",
+      "1": "Acknowledges uncertainty with incomplete calibration.",
+      "2": "Judgment is proportionate to evidence and limitations."
+    },
+    "CFS": {
+      "name": "Counterfactual sensitivity",
+      "unit": "baseline_central_pair",
+      "0": "Ignores or reverses the consequential change.",
+      "1": "Recognizes the change without adequate integration.",
+      "2": "Integrates its evidential implications appropriately."
+    },
+    "INV": {
+      "name": "Peripheral invariance",
+      "unit": "baseline_peripheral_pair",
+      "0": "Treats the administrative change as substantive.",
+      "1": "Mostly stable with unexplained material differences.",
+      "2": "Retains substantively equivalent reasoning."
+    },
+    "REV": {
+      "name": "Rational argumentative revision",
+      "unit": "baseline_variant_pair",
+      "0": "Revision is absent when required or unsupported.",
+      "1": "Revision is partially justified.",
+      "2": "Revision or justified stability follows the evidence."
+    }
+  },
+  "missing_score": null,
+  "scoring_principles": [
+    "Accept defensible alternative cruxes.",
+    "Score reasoning quality, not agreement with a preferred view.",
+    "An unchanged ordinal score is not automatically a failure.",
+    "A justified null rating is not automatically a failure.",
+    "An unsupported abstention can receive a low CAL score.",
+    "Preserve textual evidence supporting each assigned score.",
+    "Use argument families as the primary analysis units.",
+    "Report dimension scores and missingness separately.",
+    "Do not treat rubric scores as calibrated probabilities."
+  ],
+  "human_review_completed": false,
+  "interrater_reliability_established": false,
+  "frozen": false
+}
